@@ -896,7 +896,6 @@ Maui.ApplicationWindow
 
             template.iconSource: "dialog-warning"
             template.iconVisible: true
-            template.iconSizeHint: Maui.Style.iconSizes.huge
 
             standardButtons: Dialog.Discard | Dialog.Cancel
             Component.onCompleted: standardButton(Dialog.Discard).text = i18n("Close")
