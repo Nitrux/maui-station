@@ -1,14 +1,25 @@
 import QtQuick
 import QtQuick.Controls
+import QtQuick.Effects
 
 import org.mauikit.controls as Maui
 import org.mauikit.terminal as Term
 
-Maui.SplitViewItem
+Pane
 {
     id: control
     Maui.Controls.title: title
-    Maui.Controls.badgeText: ""
+    required property Item paneLayout
+    padding: 0
+    Connections
+    {
+        target: control.kterminal
+        function onActiveFocusChanged()
+        {
+            if (control.kterminal.activeFocus)
+                control.paneLayout.currentItem = control
+        }
+    }
 
     readonly property string shellProcessName : normalizedProcessName(session.shellProgram)
     readonly property string foregroundProcessName : normalizedProcessName(session.foregroundProcessName)
@@ -94,7 +105,16 @@ Maui.SplitViewItem
     signal silenceWarning()
     signal taskFinished(string commandName)
 
-    background: null
+    background: Item
+    {
+        Maui.Separator
+        {
+            anchors.bottom: parent.bottom
+            width: parent.width
+            visible: control.paneLayout.count > 1 && control.paneLayout.currentItem === control
+            color: Maui.Theme.highlightColor
+        }
+    }
 
     Component.onCompleted: previousForegroundProcessName = foregroundProcessName
     Component.onDestruction: suppressTaskFinishedNotification = true
@@ -111,6 +131,14 @@ Maui.SplitViewItem
     Term.Terminal
     {
         id: _terminal
+        layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software
+                       && control.paneLayout.count > 1
+                       && control.paneLayout.currentItem !== control
+        layer.effect: MultiEffect
+        {
+            saturation: -1
+        }
+
         background: null
 
         anchors.fill: parent
@@ -204,13 +232,7 @@ Maui.SplitViewItem
             function onFinished()
             {
                 control.suppressTaskFinishedNotification = true
-                if(currentTab.count === 1)
-                {
-                    closeTab(currentTabIndex)
-                }else
-                {
-                    closeSplit()
-                }
+                control.paneLayout.removePane(control)
             }
         }
     }

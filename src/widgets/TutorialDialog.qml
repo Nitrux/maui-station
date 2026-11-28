@@ -81,7 +81,7 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
-            label1.text: i18n("Toggle Split View")
+            label1.text: i18n("Split Focused Pane")
 
             Maui.ToolActions
             {

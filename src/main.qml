@@ -211,6 +211,37 @@ Maui.ApplicationWindow
         }
     }
 
+    Maui.ContextualMenu
+    {
+        id: paneMenu
+
+        MenuItem
+        {
+            text: i18n("Split Right")
+            icon.name: "view-split-left-right"
+            enabled: !!root.currentTab && root.currentTab.canSplitRight
+            onTriggered: root.currentTab.split(Qt.Horizontal)
+        }
+
+        MenuItem
+        {
+            text: i18n("Split Down")
+            icon.name: "view-split-top-bottom"
+            enabled: !!root.currentTab && root.currentTab.canSplitDown
+            onTriggered: root.currentTab.split(Qt.Vertical)
+        }
+
+        MenuSeparator {}
+
+        MenuItem
+        {
+            text: i18n("Close Pane")
+            icon.name: "window-close"
+            enabled: !!root.currentTab && root.currentTab.count > 1
+            onTriggered: root.currentTab.requestClosePane()
+        }
+    }
+
     Shortcut
     {
         sequence: "Ctrl+Shift+T"
@@ -222,7 +253,7 @@ Maui.ApplicationWindow
     {
         sequence: "Ctrl+Shift+E"
         context: Qt.ApplicationShortcut
-        enabled: !!root.currentTab
+        enabled: !!root.currentTab && (root.currentTab.canSplitRight || root.currentTab.canSplitDown)
         onActivated: root.currentTab.split()
     }
 
@@ -424,9 +455,24 @@ Maui.ApplicationWindow
                     }
                     text: tabInfo.title ? tabInfo.title : ""
                     icon.name: tabInfo.iconName ? tabInfo.iconName : ""
-                    Maui.Controls.badgeText: tabInfo.badgeText ? tabInfo.badgeText : ""
+                    readonly property var paneTab: mindex >= 0 && mindex < _layout.count ? _layout.tabAt(mindex) : null
+                    readonly property int paneCount: paneTab ? paneTab.count : 0
+                    readonly property string paneDescription: paneCount > 1 ? i18np("%1 terminal pane", "%1 terminal panes", paneCount) : ""
+                    Accessible.name: [text, paneDescription].filter(Boolean).join(", ")
+
+                    rightContent: Label
+                    {
+                        visible: _tabButton.paneCount > 1
+                        text: _tabButton.width < titleMetrics.advanceWidth + countMetrics.advanceWidth + _tabButton.leftPadding + _tabButton.rightPadding
+                              + Maui.Style.iconSizes.medium * 2 ? String(_tabButton.paneCount) : countMetrics.text
+                        color: Maui.Theme.disabledTextColor
+                        font: _tabButton.font
+
+                        TextMetrics { id: titleMetrics; font: _tabButton.font; text: _tabButton.text }
+                        TextMetrics { id: countMetrics; font: _tabButton.font; text: i18np("%1 pane", "%1 panes", _tabButton.paneCount) }
+                    }
                     Maui.Controls.status: typeof tabInfo.status !== "undefined" ? tabInfo.status : Maui.Controls.Normal
-                    ToolTip.text: tabInfo.toolTipText ? tabInfo.toolTipText : ""
+                    ToolTip.text: [tabInfo.toolTipText, paneDescription].filter(Boolean).join("\n")
                     Drag.active: false
                     Drag.dragType: Drag.None
                     closeButtonVisible: !_layout.mobile
@@ -537,18 +583,11 @@ Maui.ApplicationWindow
                     ToolButton
                     {
                         enabled: !!root.currentTab
-                        checkable: true
-                        checked: enabled && root.currentTab.count === 2
-                        icon.name: root.currentTab && root.currentTab.orientation === Qt.Horizontal ? "view-split-left-right" : "view-split-top-bottom"
+                        icon.name: root.currentTab && root.currentTab.preferredDirection === Qt.Horizontal ? "view-split-left-right" : "view-split-top-bottom"
                         display: ToolButton.IconOnly
-                        Maui.Controls.toolTipText: i18n("Split")
-                        onClicked:
-                        {
-                            if(root.currentTab)
-                            {
-                                root.currentTab.split()
-                            }
-                        }
+                        text: i18n("Pane Actions")
+                        Maui.Controls.toolTipText: text
+                        onClicked: paneMenu.show()
                     },
 
                     ToolSeparator
@@ -668,16 +707,11 @@ Maui.ApplicationWindow
                     ToolButton
                     {
                         enabled: !!root.currentTab
-                        checkable: true
-                        checked: enabled && root.currentTab.count === 2
-                        icon.name: root.currentTab && root.currentTab.orientation === Qt.Horizontal ? "view-split-left-right" : "view-split-top-bottom"
+                        icon.name: root.currentTab && root.currentTab.preferredDirection === Qt.Horizontal ? "view-split-left-right" : "view-split-top-bottom"
                         display: ToolButton.IconOnly
-                        Maui.Controls.toolTipText: i18n("Split")
-                        onClicked:
-                        {
-                            if(root.currentTab)
-                                root.currentTab.split()
-                        }
+                        text: i18n("Pane Actions")
+                        Maui.Controls.toolTipText: text
+                        onClicked: paneMenu.show()
                     }
                 ]
 
@@ -1056,23 +1090,7 @@ Maui.ApplicationWindow
         for(var i = 0; i < _layout.count; i ++)
         {
             var tab = _layout.contentModel.get(i)
-            var tabPaths = []
-
-            for(var j = 0; j < tab.count; j ++)
-            {
-                const term = tab.contentModel.get(j)
-                if(!term || !term.session)
-                {
-                    continue
-                }
-
-                var path = String(term.session.currentDir)
-                const tabMap = {'path': path}
-
-                tabPaths.push(tabMap)
-            }
-
-            tabs.push(tabPaths)
+            tabs.push(tab.saveNode())
         }
 
         settings.lastSession = tabs
@@ -1084,15 +1102,20 @@ Maui.ApplicationWindow
     {
         for(var i = 0; i < tabs.length; i++ )
         {
-            const tab = tabs[i]
-
-            if(tab.length === 2)
+            let node = tabs[i]
+            if (Array.isArray(node))
             {
-                root.openTab(tab[0].path, tab[1].path)
-            }else
-            {
-                root.openTab(tab[0].path)
+                if (!node.length)
+                    continue
+                node = node.length === 1 ? node[0] : {direction: root.isWide ? Qt.Horizontal : Qt.Vertical,
+                                                     first: node[0], second: node[1]}
             }
+            let first = node
+            while (first.first)
+                first = first.first
+            const tab = root.openTab(first.path)
+            tab.restoreNode(node)
+            tab.forceActiveFocus()
         }
 
         // currentTabIndex = settings.lastTabIndex
