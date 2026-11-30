@@ -31,9 +31,40 @@ Maui.Page
     Maui.InputDialog
     {
         id: _editCommandDialog
+        padding: 0
+        spacing: Maui.Style.space.small
+        width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+        height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+        Binding
+        {
+            target: _editCommandDialog.contentItem
+            property: "rightPadding"
+            value: Maui.Style.contentMargins + _editCommandDialog.contentItem.effectiveScrollBarWidth
+        }
+        Binding
+        {
+            target: _editCommandDialog.footer
+            property: "padding"
+            value: Maui.Style.contentMargins
+        }
         property int index : -1
 
         title: i18n("Edit Command")
+        Binding
+        {
+            target: _editCommandDialog.textEntry.Maui.Controls
+            property: "title"
+            value: i18n("Command")
+        }
+        Binding
+        {
+            target: _editCommandDialog.textEntry.Maui.Controls
+            property: "subtitle"
+            value: i18n("Include any arguments to pass to the shell.")
+        }
+        textEntry.font: Maui.Style.monospacedFont
+        textEntry.inputMethodHints: Qt.ImhNoAutoUppercase | Qt.ImhNoPredictiveText
+        Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Save")
         message: i18n("Edit a command shortcut")
 
         onFinished:(text) => _commandsList.edit(index, text)

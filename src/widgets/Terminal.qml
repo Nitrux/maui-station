@@ -131,6 +131,15 @@ Pane
     Term.Terminal
     {
         id: _terminal
+        property bool searchActive: false
+
+        function toggleSearchBar()
+        {
+            searchActive = !searchActive
+            if (!searchActive)
+                control.forceActiveFocus()
+        }
+
         layer.enabled: GraphicsInfo.api !== GraphicsInfo.Software
                        && control.paneLayout.count > 1
                        && control.paneLayout.currentItem !== control

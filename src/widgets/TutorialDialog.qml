@@ -6,16 +6,38 @@ import org.mauikit.controls as Maui
 Maui.InfoDialog
 {
     id: control
+    padding: 0
+    spacing: Maui.Style.space.small
+    width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+    height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+    Binding
+    {
+        target: control.contentItem
+        property: "rightPadding"
+        value: Maui.Style.contentMargins + control.contentItem.effectiveScrollBarWidth
+    }
+    Binding
+    {
+        target: control.footer
+        property: "padding"
+        value: Maui.Style.contentMargins
+    }
 
     title: i18n("Shortcuts")
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         Layout.fillWidth: true
         title: i18n("General")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("New Tab")
 
             Maui.ToolActions
@@ -31,6 +53,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Close Tab")
 
             Maui.ToolActions
@@ -46,6 +71,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Settings")
 
             Maui.ToolActions
@@ -61,11 +89,17 @@ Maui.InfoDialog
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         Layout.fillWidth: true
         title: i18n("Terminal")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Find")
 
             Maui.ToolActions
@@ -81,6 +115,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Split Focused Pane")
 
             Maui.ToolActions
@@ -96,6 +133,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Next Split")
 
             Maui.ToolActions
@@ -110,11 +150,17 @@ Maui.InfoDialog
 
     Maui.SectionGroup
     {
+        template.leftPadding: 0
+        leftPadding: 0
+        rightPadding: 0
         Layout.fillWidth: true
         title: i18n("Navigation")
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Up and Down")
 
             Maui.ToolActions
@@ -130,6 +176,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Left and Right")
 
             Maui.ToolActions
@@ -145,6 +194,9 @@ Maui.InfoDialog
 
         Maui.FlexSectionItem
         {
+            flat: true
+            leftPadding: 0
+            rightPadding: 0
             label1.text: i18n("Two Fingers Left and Right")
 
             Maui.ToolActions

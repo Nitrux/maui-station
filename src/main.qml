@@ -288,6 +288,38 @@ Maui.ApplicationWindow
         onActivated: root.openSettingsDialog()
     }
 
+    Component
+    {
+        id: _toolbarSearchComponent
+
+        Maui.SearchField
+        {
+            id: _toolbarSearchField
+            readonly property var searchField: root.currentTerminal ? root.currentTerminal.findBar : null
+            placeholderText: searchField ? searchField.placeholderText : ""
+            text: searchField ? searchField.text : ""
+            actions: searchField ? [searchField.actions[0], _searchOptionsAction] : []
+
+            Action
+            {
+                id: _searchOptionsAction
+                icon.name: "overflow-menu"
+                onTriggered: root.currentTerminal.footBar.rightContent[0].menu.popup(_toolbarSearchField, 0, _toolbarSearchField.height)
+            }
+            onTextEdited: if (searchField) searchField.text = text
+            onAccepted: if (searchField) searchField.accepted()
+            onCleared: if (searchField) searchField.clear()
+            Keys.onPressed: (event) =>
+            {
+                if (event.key === Qt.Key_F && (event.modifiers & Qt.ControlModifier) && (event.modifiers & Qt.ShiftModifier))
+                {
+                    root.currentTerminal.toggleSearchBar()
+                    event.accepted = true
+                }
+            }
+        }
+    }
+
     Maui.SideBarView
     {
         id: _sideBarView
@@ -614,6 +646,15 @@ Maui.ApplicationWindow
                 ]
 
                 tabBar.rightContent: [
+                    Loader
+                    {
+                        active: !root.compactToolbarLayout && root.currentTerminal && root.currentTerminal.searchActive
+                        visible: active
+                        Layout.fillWidth: true
+                        sourceComponent: _toolbarSearchComponent
+                        onLoaded: item.forceActiveFocus()
+                    },
+
                     ToolSeparator
                     {
                         visible: _layout.count > 0
@@ -626,7 +667,7 @@ Maui.ApplicationWindow
                         icon.name: "edit-find"
                         display: ToolButton.IconOnly
                         Maui.Controls.toolTipText: i18n("Search")
-                        checked: root.currentTerminal ? root.currentTerminal.footBar.visible : false
+                        checked: root.currentTerminal ? root.currentTerminal.searchActive : false
                         onClicked:
                         {
                             if(root.currentTerminal)
@@ -687,7 +728,15 @@ Maui.ApplicationWindow
                 preferredHeight: Maui.Style.rowHeight
                 topPadding: Maui.Style.space.small
                 bottomPadding: Maui.Style.space.small
-                forceCenterMiddleContent: false
+                forceCenterMiddleContent: root.currentTerminal && root.currentTerminal.searchActive
+                middleContent: Loader
+                {
+                    active: root.compactToolbarLayout && root.currentTerminal && root.currentTerminal.searchActive
+                    visible: active
+                    Layout.fillWidth: true
+                    sourceComponent: _toolbarSearchComponent
+                    onLoaded: item.forceActiveFocus()
+                }
                 background: Rectangle
                 {
                     color: Maui.Theme.backgroundColor
@@ -721,7 +770,7 @@ Maui.ApplicationWindow
                         icon.name: "edit-find"
                         display: ToolButton.IconOnly
                         Maui.Controls.toolTipText: i18n("Search")
-                        checked: root.currentTerminal ? root.currentTerminal.footBar.visible : false
+                        checked: root.currentTerminal ? root.currentTerminal.searchActive : false
                         onClicked:
                         {
                             if(root.currentTerminal)
@@ -921,6 +970,22 @@ Maui.ApplicationWindow
         Maui.InfoDialog
         {
             id : _confirmCloseDialog
+            padding: 0
+            spacing: Maui.Style.space.small
+            width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+            height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+            Binding
+            {
+                target: _confirmCloseDialog.contentItem
+                property: "rightPadding"
+                value: Maui.Style.contentMargins + _confirmCloseDialog.contentItem.effectiveScrollBarWidth
+            }
+            Binding
+            {
+                target: _confirmCloseDialog.footer
+                property: "padding"
+                value: Maui.Style.contentMargins
+            }
 
             property var cb : ({})
             property int index: -1
@@ -957,6 +1022,25 @@ Maui.ApplicationWindow
         id: _restoreDialogComponent
         Maui.InfoDialog
         {
+            id: _restoreDialog
+            padding: 0
+            spacing: Maui.Style.space.small
+            width: parent ? Math.min(implicitWidth, parent.width - leftMargin - rightMargin) : implicitWidth
+            height: parent ? Math.min(implicitHeight, parent.height - topMargin - bottomMargin) : implicitHeight
+            Binding
+            {
+                target: _restoreDialog.contentItem
+                property: "rightPadding"
+                value: Maui.Style.contentMargins + _restoreDialog.contentItem.effectiveScrollBarWidth
+            }
+            Binding
+            {
+                target: _restoreDialog.footer
+                property: "padding"
+                value: Maui.Style.contentMargins
+            }
+            title: i18n("Restore Session")
+            Component.onCompleted: standardButton(Dialog.Ok).text = i18n("Restore")
             message: i18n("Do you want to restore the previous session?")
             standardButtons: Dialog.Ok | Dialog.Cancel
             template.iconSource: "dialog-question"
