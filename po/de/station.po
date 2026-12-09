@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: station\n"
-"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-station/issues\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
 "PO-Revision-Date: 2023-05-05 19:33+0200\n"
 "Last-Translator: Frederik Schwarzer <schwarzer@kde.org>\n"
@@ -15,505 +15,801 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 22.07.70\n"
+"X-Generator: TolkTolk\n"
 
-#: src/helpers/keyshelper.cpp:214
-#, kde-format
-msgid "Pause"
-msgstr "Anhalten"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1628447e7854e5c4b77f8ab74ba2524896b2ab35b0434813ed026c2aa883e177",
+# "contextual:cd9343a0bb202328e756cc09f2c4a7f37027f1116cbecf080df3e2a05c149594"],
+# ["e544628a4d1afc90ce884ef0b3977df7c4d5d5c12a8b6310db391bf425cb091c",
+# "contextual:f0cd31ad4e301343a61777e383aa51cd36d6a022c8a87ab433d01223fd9a21be"]]
+#: src/main.qml:504
+msgid "%1 pane"
+msgid_plural "%1 panes"
+msgstr[0] "„%1 Pane“"
+msgstr[1] "%1 Fenster"
 
-#: src/helpers/keyshelper.cpp:215
-#, kde-format
-msgid "Interrupt"
-msgstr "Unterbrechen"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b931bda173af71193cd33ef0208c660efecdcee292c9a031970572cad3458bd1",
+# "contextual:4b3f11902def695bae4e9ed59ccf1a3446cfd25ff1584d6309668775d19145c6"],
+# ["b931bda173af71193cd33ef0208c660efecdcee292c9a031970572cad3458bd1",
+# "contextual:59241864653b43f619b00e9cc26692666b64e9fa15f7e69b4198ff7704f13c69"]]
+#: src/main.qml:492
+msgid "%1 terminal pane"
+msgid_plural "%1 terminal panes"
+msgstr[0] "„%1 Terminalfenster“"
+msgstr[1] "„%1 Terminalfenster“"
 
-#: src/helpers/keyshelper.cpp:216
-#, kde-format
-msgid "Kill"
-msgstr "Beenden (kill)"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e3515f420e63e91adf1094c37bd4759387d5d4efc989f04c7b9ee55c18d7cc93",
+# "contextual:35824ad5b5a4d300af015903023acdf24f8438305d2a388ec4fc2bee7924746a"]]
+#: src/widgets/SettingsDialog.qml:248
+msgid "1,000 Lines"
+msgstr "1.000 Zeilen"
 
-#: src/main.cpp:32
-#, kde-format
-msgid "Station"
-msgstr "Station"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["aa454c04662f8b3d670a8a79254f6a85b41723484651c7999b234d5ab1d0d15d",
+# "contextual:73fc658209af184c63fa925252823758ec9b19456bc4a0b4a4a1b02b8f367701"]]
+#: src/widgets/TutorialDialog.qml:207
+msgid "2 Fingers"
+msgstr "2 Finger-Geste"
 
-#: src/main.cpp:34
-#, kde-format
-msgid "Convergent terminal emulator."
-msgstr ""
-
-#: src/main.cpp:38
-#, kde-format
-msgid "Camilo Higuita"
-msgstr "Camilo Higuita"
-
-#: src/main.cpp:38
-#, kde-format
-msgid "Developer"
-msgstr "Entwickler"
-
-#: src/main.qml:151 src/widgets/TutorialDialog.qml:136
-#, kde-format
-msgid "Commands"
-msgstr "Befehle"
-
-#: src/main.qml:159
-#, kde-format
-msgid "Bookmarks"
-msgstr ""
-
-#: src/main.qml:283 src/main.qml:345 src/widgets/TutorialDialog.qml:47
-#, kde-format
-msgid "New Tab"
-msgstr "Neues Unterfenster"
-
-#: src/main.qml:296 src/widgets/TutorialDialog.qml:20
-#, kde-format
-msgid "Split"
-msgstr "Teilen"
-
-#: src/main.qml:310
-#, kde-format
-msgid "Tutorial"
-msgstr "Einführung"
-
-#: src/main.qml:322
-#, kde-format
-msgid "Settings"
-msgstr "Einstellungen"
-
-#: src/main.qml:332
-#, kde-format
-msgid "About"
-msgstr "Über"
-
-#: src/main.qml:341
-#, kde-format
-msgid "Nothing here"
-msgstr ""
-
-#: src/main.qml:342
-#, kde-format
-msgid "To start hacking open a new tab or a split screen."
-msgstr ""
-
-#: src/main.qml:362
-#, kde-format
-msgid "Function Keys"
-msgstr "Funktionstasten"
-
-#: src/main.qml:371
-#, kde-format
-msgid "Nano"
-msgstr "Nano"
-
-#: src/main.qml:380
-#, kde-format
-msgid "Ctrl Modifiers"
-msgstr ""
-
-#: src/main.qml:389 src/widgets/TutorialDialog.qml:111
-#, kde-format
-msgid "Navigation"
-msgstr "Navigation"
-
-#: src/main.qml:398
-#, kde-format
-msgid "Favorite"
-msgstr "Favoriten"
-
-#: src/main.qml:407
-#, kde-format
-msgid "Signals"
-msgstr ""
-
-#: src/main.qml:418
-#, kde-format
-msgid "More Signals"
-msgstr ""
-
-#. i18n("Close")
-#: src/main.qml:493
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f7a1a1fc746cd1a786ecf237cf87593d53208aab9ad5f6bb8d0b6bd2d1d607f5",
+# "contextual:78be7edddf793c9a62d14b0191ee0c539eedc94959f180872ba7d901237d9de9"]]
+#: src/main.qml:994
 msgid ""
 "A process is still running. Are you sure you want to interrupt it and close "
 "it?"
 msgstr ""
+"Eine Prozess läuft noch. Sind Sie sicher, dass Sie ihn unterbrechen und "
+"schließen möchten?"
 
-#: src/main.qml:524
-#, kde-format
-msgid "Do you want to restore the previous session?"
+#: src/main.qml:207 src/main.qml:707
+msgid "About"
+msgstr "Über"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ce6846daf9dd6124db94b20a7ded97badd513344e532535837bcb4bd3c4e3a3",
+# "contextual:c8aba757734dcaf7c367eb2c59b82acdb9c56a44c5dff535fd06cd973d903591"]]
+#: src/widgets/SettingsDialog.qml:58
+msgid "Ask before closing a tab or split that still has a running task."
 msgstr ""
+"Frage vor dem Schließen eines Tabes oder Fensters ab, in dem noch eine "
+"laufende Aufgabe ist."
 
-#: src/widgets/CommandShortcuts.qml:19
-#, kde-format
-msgid "Filter/Add"
-msgstr ""
-
-#: src/widgets/CommandShortcuts.qml:36
-#, kde-format
-msgid "Edit Command"
-msgstr "Befehl bearbeiten"
-
-#: src/widgets/CommandShortcuts.qml:37
-#, kde-format
-msgid "Edit a command shortcut"
-msgstr ""
-
-#: src/widgets/CommandShortcuts.qml:48
-#, kde-format
-msgid "Remove"
-msgstr "Entfernen"
-
-#: src/widgets/CommandShortcuts.qml:58
-#, kde-format
-msgid "Edit"
-msgstr "Bearbeiten"
-
-#: src/widgets/CommandShortcuts.qml:76
-#, kde-format
-msgid "No Commands"
-msgstr "Keine Befehle"
-
-#: src/widgets/CommandShortcuts.qml:77
-#, kde-format
-msgid "Start adding new command shortcuts"
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:20 src/widgets/SettingsDialog.qml:273
-#, kde-format
-msgid "Font"
-msgstr "Schriftart"
-
-#: src/widgets/SettingsDialog.qml:56 src/widgets/SettingsDialog.qml:254
-#, kde-format
-msgid "Alerts"
-msgstr "Warnungen"
-
-#: src/widgets/SettingsDialog.qml:60
-#, kde-format
-msgid "Running Task"
-msgstr "Laufende Vorgänge"
-
-#: src/widgets/SettingsDialog.qml:61
-#, kde-format
-msgid "Prevent from closing a running task."
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:72
-#, kde-format
-msgid "Finished Task"
-msgstr "Abgeschlossener Vorgang"
-
-#: src/widgets/SettingsDialog.qml:73
-#, kde-format
-msgid "Emit a notification when a pending process has finished."
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:84
-#, kde-format
-msgid "Silent"
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:85
-#, kde-format
-msgid ""
-"Emit an alert when a running task has been silent for more than 30 seconds."
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:98
-#, kde-format
-msgid "Interface"
-msgstr "Oberfläche"
-
-#: src/widgets/SettingsDialog.qml:103
-#, kde-format
-msgid "Color"
-msgstr "Farbe"
-
-#: src/widgets/SettingsDialog.qml:104
-#, kde-format
-msgid "Switch between light and dark colorscheme."
-msgstr "Zwischen hellem und dunklem Farbschema umschalten."
-
-#: src/widgets/SettingsDialog.qml:112
-#, kde-format
-msgid "Light"
-msgstr "Hell"
-
-#: src/widgets/SettingsDialog.qml:119
-#, kde-format
-msgid "Dark"
-msgstr "Dunkel"
-
-#: src/widgets/SettingsDialog.qml:127
-#, kde-format
-msgid "Adaptive"
-msgstr "Adaptiv"
-
-#: src/widgets/SettingsDialog.qml:151 src/widgets/TutorialDialog.qml:10
-#: src/widgets/TutorialDialog.qml:15
-#, kde-format
-msgid "Shortcuts"
-msgstr "Kurzbefehle"
-
-#: src/widgets/SettingsDialog.qml:152
-#, kde-format
-msgid "Enable the sidebar with commands and places shortcuts."
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:163
-#, kde-format
-msgid "Translucency"
-msgstr "Transparenz"
-
-#: src/widgets/SettingsDialog.qml:164
-#, fuzzy, kde-format
-#| msgid "Translucency"
-msgid "Translucent background."
-msgstr "Transparenz"
-
-#: src/widgets/SettingsDialog.qml:175
-#, kde-format
-msgid "Tab Title"
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:183
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4c2a3993c15df5918ed140a3ea63cf8f45fb449cfe32254767dea894675c2cf4",
+# "contextual:23798fd0a982b8fcf71def9ab425635b49337b3f5c9b333c6f807644d438ed7c"]]
+#: src/widgets/SettingsDialog.qml:141
 msgid "Auto"
+msgstr "Automatisch"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["71e8fe1344f0af0e4154a47e922d39febdcd1bd8c8554022213d4fc3d115afaf",
+# "contextual:6af9058db98bbb9e65ce2712879cb66194ab6f3b6654a1e0935325b20e370f65"]]
+#: src/main.qml:376
+msgid "Bookmarks"
+msgstr "Markierungen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4ba8633549392748667f4cc2791c42445a9c4b6646a74886e09299f82911bb8a",
+# "contextual:edd04db99e3e458fc54a9de79a26a4671cb27c4b3307502e5432a9a012172033"]]
+#: src/widgets/SettingsDialog.qml:185
+msgid "Change the color scheme of the terminal."
+msgstr "Ändern Sie das Farbschema des Terminals."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4b223eda810ac50fe8edb569583ad53d024a67aa9ce0087207c8f4cadf4f75ed",
+# "contextual:eee3dea2bfac565a5d0783d48963f04ef4e844df5c3ea748ec7f6e8f7f35277d"]]
+#: src/widgets/SettingsDialog.qml:242
+msgid ""
+"Choose whether to keep no scrollback, 1,000 lines, or an unlimited history."
 msgstr ""
+"Wählen Sie aus, ob keine Zeilenübersicht angezeigt werden soll, 1.000 Zeilen"
+" oder eine unbegrenzte Zeilenübersicht."
 
-#: src/widgets/SettingsDialog.qml:190
-#, kde-format
-msgid "Process"
-msgstr ""
+#: src/main.qml:993 src/main.qml:1000
+msgid "Close"
+msgstr "Schließen"
 
-#: src/widgets/SettingsDialog.qml:197
-#, kde-format
-msgid "Directory"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["44b3787a506f6c7f4dfd2a1682cd5a83f47d6ca9a5388f4e64e7f61e56a226ff",
+# "contextual:a59652c9a3f5b6ff314fefeb0bf3155dd46a66d103bad59e47c0971a3704c709"]]
+#: src/main.qml:238
+msgid "Close Pane"
+msgstr "Schließen Fenster"
 
-#: src/widgets/SettingsDialog.qml:207
-#, kde-format
-msgid "Terminal"
-msgstr "Terminal"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["9b2768675139b2171481bc57bca07c864b7df83cb9318b05a9a43b1feb88fab0",
+# "contextual:cd6f1320534e23670e91b847f2198f67c80ba4b24c77910412b02677530fdeb9"]]
+#: src/widgets/TutorialDialog.qml:59
+msgid "Close Tab"
+msgstr "Tab schließen"
 
-#: src/widgets/SettingsDialog.qml:212
-#, kde-format
-msgid "Save Session"
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:213
-#, kde-format
-msgid "Restore previous session on startup."
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:226
-#, kde-format
-msgid "Adaptive Color Scheme"
-msgstr "Adaptives Farbschema"
-
-#: src/widgets/SettingsDialog.qml:227
-#, kde-format
-msgid "Colors based on the current style."
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:240
-#, kde-format
+#: src/widgets/SettingsDialog.qml:184
 msgid "Color Scheme"
 msgstr "Farbschema"
 
-#: src/widgets/SettingsDialog.qml:241
-#, kde-format
-msgid "Change the color scheme of the terminal."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c8505b89f048a58130cfefe1c5c2e187bda45de61f2cfe0d09aff340c9edd5a9",
+# "contextual:560eec7410a839f686ffe26fe573b983a38ebc78c10a24252e71a3016810ac8a"]]
+#: src/widgets/CommandShortcuts.qml:57
+msgid "Command"
+msgstr "Befehl"
 
-#: src/widgets/SettingsDialog.qml:255
-#, kde-format
-msgid "Alert on processes and prevent closing them."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["8e4c1af262c4821587169eaadc47d16b31579ceda0b3e6b9b8e5b6fd3f92e630",
+# "contextual:f700d0819e436b5050de40e473be3fad8e150c2bc62b6d237f0725fb81197529"]]
+#: src/widgets/TerminalLayout.qml:89
+msgid "Command '%1' has finished in tab: %2"
+msgstr "Befehl ‘%1’ ist in der Registerkarte %2 abgeschlossen."
 
-#: src/widgets/SettingsDialog.qml:268
-#, kde-format
+#: src/main.qml:368
+msgid "Commands"
+msgstr "Befehle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d1e21694916acb077dc3ee9c2f5004534ea76dd21e15a0627a9f7901607e7ad9",
+# "contextual:81afff826a6f8a891a0b336b58930b55e2e6b864c89f58c4fd6766d2b2b921e8"]]
+#: src/main.cpp:42
+msgid "Convergent terminal emulator."
+msgstr "Konvergenter Terminal-Emulator"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5d20939bd986d84d113bf83d73dc98a30035de0ca45f8e9c4d2cdf103dd5a37f",
+# "contextual:c85dd530a867859303a9800ee6ec73c6c5a58da6ba61b3e52cab0d7d70db5406"]]
+#: src/main.qml:853
+msgid "Ctrl Modifiers"
+msgstr "Tastenbelegung"
+
+#: src/main.cpp:46 src/main.cpp:47
+msgid "Developer"
+msgstr "Entwickler"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49d7690f3cac715ad890f249868083f586c2a27e9b85e7fefbb045fdff471f4f",
+# "contextual:8383db472fe7d27f409efbfd206d2057d75d896c9de877a495c8293cdb22de95"]]
+#: src/widgets/SettingsDialog.qml:155
+msgid "Directory"
+msgstr "Verzeichnis"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ccb27f03f03ed86659485a95d9940964513549cc06cff298b8dae691cf3b6762",
+# "contextual:6a270cec39b0f02246cb06a452cf2299c33f54a6d0b798ec1dd3bf6d6fd5b588"]]
+#: src/widgets/SettingsDialog.qml:211
 msgid "Display"
-msgstr ""
+msgstr "Anzeigen"
 
-#: src/widgets/SettingsDialog.qml:274
-#, kde-format
-msgid "Font family and size."
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ea7a016d73e5abb97acc5fbd35e161389798dfa68a21034e510d5b1409c3f7de",
+# "contextual:01d7f843e1eac028be7fd871c41ab83c91dd233e51295cebdca49a00b4d7e7dc"]]
+#: src/main.qml:1044
+msgid "Do you want to restore the previous session?"
+msgstr "Möchten Sie die vorherige Sitzung wiederherstellen?"
 
-#: src/widgets/SettingsDialog.qml:286
-#, kde-format
-msgid "Line Spacing"
-msgstr "Zeilenabstand"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["79c57a43087d378591a8118d6f6f8c9fe660043f05e8b553011d44007048e02d",
+# "contextual:04ad0c3e82f53e9ad953c3739e899781b13d6203b42e3625c533d6497a0b669b"]]
+#: src/widgets/TutorialDialog.qml:173 src/widgets/TutorialDialog.qml:210
+msgid "Down"
+msgstr "Nach unten swippen"
 
-#: src/widgets/SettingsDialog.qml:298
-#, kde-format
-msgid "History Size"
-msgstr ""
+#: src/widgets/CommandShortcuts.qml:89
+msgid "Edit"
+msgstr "Bearbeiten"
 
-#: src/widgets/SettingsDialog.qml:299
-#, kde-format
-msgid "Number of lines to keep in buffer. Less than zero means infinite lines."
-msgstr ""
+#: src/widgets/CommandShortcuts.qml:52
+msgid "Edit Command"
+msgstr "Befehl bearbeiten"
 
-#: src/widgets/SettingsDialog.qml:311
-#, kde-format
-msgid "Enable Bold"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bcc6f6b6df6232944c4d67a99729f0191e1fcb4a7e1c6c583cae591ed2615b88",
+# "contextual:6908cd1542dc22010ed6487602141a8884045cc93cb2334c2be5e39e227c5eb5"]]
+#: src/widgets/CommandShortcuts.qml:68
+msgid "Edit a command shortcut"
+msgstr "Einen Befehlsabrufkürzel bearbeiten"
 
-#: src/widgets/SettingsDialog.qml:322
-#, kde-format
-msgid "Blinking Cursor"
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:333
-#, kde-format
-msgid "Full Cursor Height"
-msgstr ""
-
-#: src/widgets/SettingsDialog.qml:344
-#, kde-format
-msgid "Antialias text"
-msgstr ""
-
-#: src/widgets/Terminal.qml:80
-#, fuzzy, kde-format
-#| msgid "New Command"
-msgid "Save as Command"
-msgstr "Neuer Befehl"
-
-#: src/widgets/Terminal.qml:89
-#, kde-format
-msgid "Open Current Location"
-msgstr ""
-
-#: src/widgets/Terminal.qml:122
-#, kde-format
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2fae6fb30b0d0077f771923d6d037d8e43c45e6078e2b3c31637a489c029cee5",
+# "contextual:ac94d7a2686c9fd6ce4b06a4bbc484c338e04274bfad6f4c80cd9231f9501de8"]]
+#: src/widgets/Terminal.qml:191
 msgid "Email"
-msgstr ""
+msgstr "E-Mail"
 
-#: src/widgets/Terminal.qml:132
-#, kde-format
-msgid "Search Web"
-msgstr ""
+#: src/main.qml:871
+msgid "Favorite"
+msgstr "Favoriten"
 
-#: src/widgets/Terminal.qml:142
-#, kde-format
-msgid "Watch for Silence"
-msgstr ""
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["481f647c48b11338aa668fbad3b3226dc6013a2cdc4f4a908f3f5bb9c9ea3938",
+# "contextual:62fa9a67cc62db3f1cd54c2111eead14be0e63dd4eb299921e101dfc26e12e80"]]
+#: src/widgets/CommandShortcuts.qml:19
+msgid "Filter/Add"
+msgstr "Filtern/Hinzufügen"
 
-#: src/widgets/TerminalLayout.qml:29
-#, kde-format
-msgid "View"
-msgstr ""
-
-#: src/widgets/TerminalLayout.qml:40
-#, kde-format
-msgid "Process Finished"
-msgstr ""
-
-#: src/widgets/TerminalLayout.qml:40
-#, kde-format
-msgid "Running task has finished for tab: %1"
-msgstr ""
-
-#: src/widgets/TerminalLayout.qml:60
-#, kde-format
-msgid "Pending Process"
-msgstr ""
-
-#: src/widgets/TerminalLayout.qml:60
-#, kde-format
-msgid "Running process '%1' has been inactive for more than 30 seconds."
-msgstr ""
-
-#: src/widgets/TutorialDialog.qml:16
-#, kde-format
-msgid "When using a keyboard you can use the following shortcuts to navigate."
-msgstr ""
-
-#: src/widgets/TutorialDialog.qml:21
-#, kde-format
-msgid "Open a new split view, vertically or horizontally."
-msgstr ""
-
-#: src/widgets/TutorialDialog.qml:67
-#, kde-format
+#: src/widgets/TutorialDialog.qml:103
 msgid "Find"
 msgstr "Suchen"
 
-#: src/widgets/TutorialDialog.qml:68
-#, kde-format
-msgid "Open the find bar."
-msgstr "Die Suchleiste öffnen."
+#: src/widgets/SettingsDialog.qml:76
+msgid "Finished Task"
+msgstr "Abgeschlossener Vorgang"
 
-#: src/widgets/TutorialDialog.qml:88
-#, kde-format
-msgid "Switch"
-msgstr "Wechseln"
+#: src/widgets/SettingsDialog.qml:18 src/widgets/SettingsDialog.qml:216
+msgid "Font"
+msgstr "Schriftart"
 
-#: src/widgets/TutorialDialog.qml:89
-#, kde-format
-msgid "Switch between split views."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["53ef8581edaa3a3435fef9a5e72f81d85aefb5b83dfb682e657accc6408a4fa5",
+# "contextual:4a0e827104b1a8b4f2bd58eac83e6eb7d14c93a713a18f642be77690e2ff5721"]]
+#: src/widgets/SettingsDialog.qml:217
+msgid "Font family and size."
+msgstr "Schriftfamilie und Größe"
+
+#: src/main.qml:835
+msgid "Function Keys"
+msgstr "Funktionstasten"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e70a37c36b12351115a4ff67b11c911e26d1a0322c671bb0b81f11dafa6a11c7",
+# "contextual:41f849fa51ee7a2e9da7f8db413aa3c23fe09bab7e7ba963ad3171c584c1a2d8"]]
+#: src/widgets/TutorialDialog.qml:34
+msgid "General"
+msgstr "Allgemeine Einstellungen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["2b050c73c1ee0faf7b0cd83d1b75a02b6fb38eff2e16362213ca061666e14b46",
+# "contextual:e5eadac6613193bd006cf9ba7f585c44eb3f1da12fac7dbdecfe24c84bd04529"]]
+#: src/widgets/SettingsDialog.qml:241
+msgid "History Size"
+msgstr "Geschichtsgröße"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["18077cdf8164d0a747c1e7cc29f374680e40cc5b79eea203faf2e2c1ba49b608",
+# "contextual:8592a4632692a263517b035aa4012d25effc0f9670f98bd92007104f45775ec4"]]
+#: src/widgets/CommandShortcuts.qml:63
+msgid "Include any arguments to pass to the shell."
+msgstr "Alle Argumente für die Shell angeben"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["30cc38a98a3432a215bc4ccfdcdf569eb39728dfaefa908a284b0f78e71b6e31",
+# "contextual:c78aefc38f8cb24cd60f914c956066f09c37164d13c16efe78438adaee4dbc37"]]
+#: src/widgets/SettingsDialog.qml:249
+msgid "Infinite"
+msgstr "Unbegrenzt"
+
+#: src/widgets/SettingsDialog.qml:117
+msgid "Interface"
+msgstr "Oberfläche"
+
+#: src/helpers/keyshelper.cpp:215
+msgid "Interrupt"
+msgstr "Unterbrechen"
+
+#: src/helpers/keyshelper.cpp:216
+msgid "Kill"
+msgstr "Beenden (kill)"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c67bbf77d4953efacf2ccc65dd148c73bdfc077eca2702b7609b81b1332b5e1a",
+# "contextual:b759b3843bb0c8f4da215f896942f0297ea8ecf715781941563c7c2bce34000e"]]
+#: src/widgets/TutorialDialog.qml:190
+msgid "Left"
+msgstr "Nach links swippen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c9e00992756b3daf7f774103b7eeeb075aed909f02248e9aa74cb54c6787b054",
+# "contextual:0b3d845fe102d3d2dd968c7df8f96c84fa38df9563d41821f30d6f66041ac468"]]
+#: src/widgets/TutorialDialog.qml:182
+msgid "Left and Right"
+msgstr "Nach links und rechts swippen"
+
+#: src/widgets/SettingsDialog.qml:229
+msgid "Line Spacing"
+msgstr "Zeilenabstand"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e43e1df96ab34daea904164af55b8284c8961cc08a98eab60633c53fac9e8dc9",
+# "contextual:bb6e4ca663e4b4a7c115bde8ae0e5815b55cb9f46a5e923ae9531b83f91480d4"]]
+#: src/main.qml:891
+msgid "More Signals"
+msgstr "Weitere Signale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7d61148b04f05fa8e2952b95c3fbe55a37b92c4107977431f0fc7644a3d27e63",
+# "contextual:8044f441c2779385eaafcd16cf43968e613f4070c3d860885e6c9dc77cf0efef"]]
+#: src/main.qml:558
+msgid "Move Left"
+msgstr "Nach links verschieben"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0c93efcbcf5938595b7454df04876022725633e96d2cf91c419b71bd79566c54",
+# "contextual:4957966ecdf266826030fab9c8ee4db88b94de5d16b43aa956f71e863bd2f1b0"]]
+#: src/main.qml:571
+msgid "Move Right"
+msgstr "Nach rechts verschieben"
+
+#: src/main.qml:844
+msgid "Nano"
+msgstr "Nano"
+
+#: src/main.qml:862 src/widgets/TutorialDialog.qml:157
+msgid "Navigation"
+msgstr "Navigation"
+
+#: src/main.qml:611 src/main.qml:752 src/widgets/TutorialDialog.qml:41
+msgid "New Tab"
+msgstr "Neues Unterfenster"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["c8b1c94e67a0fe98909551feaa263de72d9f974a13204ce49783f2b21fdabffc",
+# "contextual:a1b8be62eddac4f0dd2f2e57b9a6415581c125f6c10b9ae9bb40ff17cca45e7d"]]
+#: src/widgets/TutorialDialog.qml:139
+msgid "Next Split"
+msgstr "Nächsten Abschnitt öffnen"
+
+#: src/widgets/CommandShortcuts.qml:107
+msgid "No Commands"
+msgstr "Keine Befehle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0b230c2c00606239298c9f35e0ae2454224ee0b6abd7b785baa2fdf112d541e2",
+# "contextual:35085af2e81ccc35185bb46b49e842047e8d5e15ba4de3a8e7666031afd33656"]]
+#: src/widgets/SettingsDialog.qml:198
+msgid "Notifications and safeguards for running processes."
+msgstr "Benachrichtigungen und Schutzmechanismen für laufende Prozesse"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a21a51888215f3db696323321239d083d9a07e040b87491d8b9e8eb32813ef76",
+# "contextual:8adb27833084ae0b3012f42caaabb8694c069a84927856c24f8844ff57521635"]]
+#: src/widgets/SettingsDialog.qml:247
+msgid "Off"
+msgstr "Ausgeschaltet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["51ca0004685c3292adad0408b822a2ab82a35136f8cdde2e4f4dcb557c67b8e6",
+# "contextual:5a3ab3542fce2a71b6efbfa2f78b8590c23f4b24aba9761f8380df982c07f492"]]
+#: src/widgets/Terminal.qml:175
+msgid "Open Current Location"
+msgstr "Öffnen der aktuellen Position"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1416a53f7c0c6653e558c2a724ca1479b69932b4cf3b75cf56f48ee7b1283f13",
+# "contextual:dc5368a38bd6496d71072fa15eab0e55b7068c9ffd7bd49abd6c4cd20cb62127"]]
+#: src/main.qml:816
+msgid "Open a new tab or split view to start exectuing commands."
 msgstr ""
+"Eröffnen Sie einen neuen Tab oder verwenden Sie eine geteilte Ansicht, um "
+"Befehle auszuführen."
 
-#: src/widgets/TutorialDialog.qml:112
-#, kde-format
-msgid "On touch devices you can use the following gestures to navigate."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["6e8ce4e0a1f639841a2e0632615ef98c388fa6dfff6efcabab9f75a5ca911a21",
+# "contextual:b82c8bd448a8885dc6fd8360ee6acd604999b2f668e1e1b5d67672a78b42e8de"]]
+#: src/main.qml:620 src/main.qml:761
+msgid "Pane Actions"
+msgstr "Panelaktionen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["5d2d21fe4f37056930fef6ccb08ef5cabc86c475bd16c2bc5277f55f1d52796d",
+# "contextual:bfd93620466c09e668942167a23234c62de10f798c5a447950c9f315fbaff0b0"]]
+#: src/main.cpp:69
+msgid "Pass an argument to the command."
+msgstr "Übergeben Sie einen Argument an den Befehl"
+
+#: src/helpers/keyshelper.cpp:214
+msgid "Pause"
+msgstr "Anhalten"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["592d261927a1608c174d152ba11b8899d19fb834c0b7411123a14053d871f059",
+# "contextual:5349b6e810bb870e6d3542320bb62c5c11a27c6e24488c5f02ba2a2e510253ac"]]
+#: src/widgets/TerminalLayout.qml:97
+msgid "Pending Process"
+msgstr "Wartender Prozess"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["256885a251f0102ef85c955f06bb9fd392a44b69239909f673e7fc1c0341ec4b",
+# "contextual:2d0b303fea43c9c12d526e77ffd41cc3b4bd0941d4c442d9332d661a68f0c4be"]]
+#: src/widgets/SettingsDialog.qml:148
+msgid "Process"
+msgstr "Prozess"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["e90564a2afb0b3bbc82948b0772582c9a261754a05b1bfd438449c5c7566a163",
+# "contextual:85016fa98c3ed2c693481a10b966f65809ab314bb192fef649822464bec6daaf"]]
+#: src/widgets/TerminalLayout.qml:88
+msgid "Process Finished"
+msgstr "Prozess abgeschlossen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["b7df032cdbca3ecd8259ad5e3df57c16fd879322d0b86349d66950e057b28cbe",
+# "contextual:12223ad76128584486bd75826273ba29665f6b7f43e877a52f47882964837e96"]]
+#: src/widgets/SettingsDialog.qml:57
+msgid "Protect Running Tasks"
+msgstr "Schützen laufender Aufgaben"
+
+#: src/widgets/CommandShortcuts.qml:79
+msgid "Remove"
+msgstr "Entfernen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ab99a15c6bcda97945b0611d5ae255f88207719004370e9dab12d062646b765d",
+# "contextual:c299c24cc5a048e5bbb0da32fae1dc6ac89e650566e93227042ca4de69026f5c"]]
+#: src/main.qml:1043
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bcda15cd9baae22d070b8389adad3611b7af571d36be76d2470280cc0a13f353",
+# "contextual:1fd4f4c066ee7847eb0da7c7722cf20c6627875405435c40c7b4951967154cb9"]]
+#: src/main.qml:1042
+msgid "Restore Session"
+msgstr "Wiederherstellen der Sitzung"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1ccd040aab574fdd465c7d466661bece6247a3121b7eb968f067414c77329354",
+# "contextual:3e32fe64403fcd40ce7ab76c33b00264ef9e71e484d467911cfb1376ede38f93"]]
+#: src/widgets/SettingsDialog.qml:171
+msgid "Restore previous session on startup."
+msgstr "Vorherige Sitzung bei Start wiederherstellen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["3abe58970580d3c6e5944d1be59108ea39c192c5895427843617393c406dc505",
+# "contextual:b1f359a0a8fa3b845bc0b29f2336af982a892ce07f9c5a1ec5ccbcb5219ecb0c"]]
+#: src/widgets/TutorialDialog.qml:191
+msgid "Right"
+msgstr "Nach rechts swippen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ed1a97a1b92b7a545e6018d478cfd79e075615c147ea1c7ce6946bffaaf68651",
+# "contextual:a467bbef149f2fb24a5a94451b4410973b45563bf9f724ed0db4fc76cf63a37d"]]
+#: src/main.qml:815
+msgid "Run a Command"
+msgstr "Einen Befehl ausführen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["fd87186f70caa379f08af0e15975d2754d8b005593cc2623b49515b855d6531e",
+# "contextual:bd514098aca84ffdd7cb1e8b9f5a15b43ca66ba73901f57005c0931098bf9cc8"]]
+#: src/main.cpp:66
+msgid "Run a command in a new terminal tab."
+msgstr "Führen Sie einen Befehl in einem neuen Terminal-Tab aus"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d53980ffc3c1513c83b7f4ff336a184128e7fb0fbdd7c5979bf6ba704abed798",
+# "contextual:d6d50cf3f28d7643056338799a968f6761a0ce39730ff8f6ecc32f96a3077467"]]
+#: src/widgets/TerminalLayout.qml:98
+msgid "Running process '%1' has been inactive for more than 30 seconds."
+msgstr "Der laufende Prozess ‘%1’ ist seit mehr als 30 Sekunden inaktiv."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["f6b2ff39f540eb8164628b1f1a838aea1eb673394253fa603d8935297eaaf36e",
+# "contextual:17ff3a7b62fc4d65a1575395ef67776b9b347398de558e0bb666b4e84a1856be"]]
+#: src/widgets/CommandShortcuts.qml:67
+msgid "Save"
+msgstr "Speichern"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["16e05a8c90606cecf0ee7eb7412334922281797187cf3f2f8c14933a761edeb6",
+# "contextual:860c003c8ebfc931772169cfd13d1358f0beca9c1dcc4daf06c25f58a67b9b4e"]]
+#: src/widgets/SettingsDialog.qml:170
+msgid "Save Session"
+msgstr "Sitzung speichern"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["dd097e77dd737a2ac71a1f2faa492711111dd78d77d8ae7d9067c57b01e78810",
+# "contextual:9d06ffe6e68c578ec90dcc8a5412f64a18aa2646268dde5a0e8ac4db54942a94"]]
+#: src/main.qml:669 src/main.qml:772
+msgid "Search"
+msgstr "Suchen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["bed6d2e0b53d9b94340e24020cd4208c0df992f6b34908bca243d681838759b1",
+# "contextual:750be0d7ce6c483afe98d074c6edac90d33174ab962caac516f3659b8f4e9bae"]]
+#: src/widgets/Terminal.qml:201
+msgid "Search Web"
+msgstr "Suchen im Internet"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["22b25b26cccbd042c16d9f7cd97f788dfa3362f3af1d160aec89999afe8a2c66",
+# "contextual:4cf939feba44992bbc66ecbd4e0fc246103b808768ac8cf5bad896236fb9220c"]]
+#: src/main.cpp:72
+msgid "Set the terminal working directory."
+msgstr "Legen Sie den Arbeitsordner des Terminals fest"
+
+#: src/main.qml:201 src/main.qml:701 src/widgets/TutorialDialog.qml:77
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: src/main.qml:193 src/main.qml:693 src/widgets/TutorialDialog.qml:26
+msgid "Shortcuts"
+msgstr "Kurzbefehle"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["4f7dc08dc6b1dbfb1e9d35bade33102c45057621eb924f616fcaac36327f48ab",
+# "contextual:8a5304004700c736c2d9b5bb52de7fc05202665864fa4ab2865307b0d3712aa1"]]
+#: src/widgets/SettingsDialog.qml:77
+msgid ""
+"Show a toast and send a system notification when a running task finishes."
 msgstr ""
+"Wenn eine laufende Aufgabe abgeschlossen ist, wird ein Toast angezeigt und "
+"eine Systembenachrichtigung gesendet."
 
-#: src/widgets/TutorialDialog.qml:116
-#, kde-format
-msgid "Up & Down"
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ed4ce8a51e1bdb0e7539e5620f4c7fe6a53e3719d657698d885bff0b37e88124",
+# "contextual:0aa4572d0530c4b6b376f9a3a804db6d8160a0c5ab492a031b4aeb73bb3c70d6"]]
+#: src/widgets/SettingsDialog.qml:96
+msgid ""
+"Show an alert when a running task has produced no output for more than 30 "
+"seconds."
 msgstr ""
+"Wenn eine laufende Aufgabe mehr als 30 Sekunden lang keine Ausgabe erzeugt "
+"hat, wird eine Warnmeldung angezeigt."
 
-#: src/widgets/TutorialDialog.qml:117
-#, kde-format
-msgid "Swipe up or down to navigate the commands history."
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["10f8feeb6d40d05dbb5549a516acda64727b93fe045dd976fbf7b6b99184feb1",
+# "contextual:24419a86cba5b14001d28e0ef76b3e6e89d2c09d7ab916279637605f549232e7"]]
+#: src/main.qml:179
+msgid "Show tabs"
+msgstr "Tabellen anzeigen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["46832b266095641621ce2d404280687a5090f371f178a2d887929e048758c34d",
+# "contextual:c2d20b42363b66bd4c834c2f1439e381b58bebecba47f32a65b8b9802cb43312"]]
+#: src/main.qml:880
+msgid "Signals"
+msgstr "Signale"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["843e48c945a91a7fa2ad5691d720110b5c257a7e94d51d413b103cb8d06c5d46",
+# "contextual:abcc4d54f5f72f9d70282e620a3ce82a6270cafd50b6c5e1fe058b6a20235338"]]
+#: src/widgets/SettingsDialog.qml:95
+msgid "Silent Process"
+msgstr "Die Aufgabe wird in stiller Modus ausgeführt."
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d24b0c4cf2effae65b663838190a4fcb64ca652f6c037a1fe39fae325923b9be",
+# "contextual:2ce5d20b81ae29a8b7aa63e17d520aead16516311748fd244ac83325e55c3b13"]]
+#: src/main.qml:228
+msgid "Split Down"
+msgstr "Nach unten teilen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d6f1aab2c12009b7b18b62d8c35c83bb3192d6e974ad4ef4329231104259281f",
+# "contextual:f611a7a6a243eefe08ce11d0361691105750d2e50ec9870e7022e6f95f58d19b"]]
+#: src/widgets/TutorialDialog.qml:121
+msgid "Split Focused Pane"
+msgstr "Aufgeteilte Fokussierungsleiste"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["a04807c2a14fe57b67034fe190bbca28a9e39e8b68edb0066b0a84e97b00fe4b",
+# "contextual:106fc4efedf89667ed0cb6b0736e494103fe0205b7513780323dcf3ccbebc0cb"]]
+#: src/main.qml:220
+msgid "Split Right"
+msgstr "Nach rechts teilen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["49f8416750247f7144cd204aea62a445272a18dce2aad14db9d411a35afdc30e",
+# "contextual:d862f9629be234595f06627e21f0d42da8d50481b93167db9cc27a248d10b66c"]]
+#: src/widgets/CommandShortcuts.qml:108
+msgid "Start adding new command shortcuts"
+msgstr "Neue Befehlsabrufkürzeln hinzufügen"
+
+#: src/main.cpp:40
+msgid "Station"
+msgstr "Station"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["0fd570d4bd23e75f452699f1a422423ed3caec2969ec1f3cf5cb14ff7a21f02f",
+# "contextual:e3de7bd045606e7acd48dd7621cf5e182bd3727533f8462439ae537c0461b4bc"]]
+#: src/widgets/TutorialDialog.qml:171 src/widgets/TutorialDialog.qml:189
+#: src/widgets/TutorialDialog.qml:208
+msgid "Swipe"
+msgstr "Schwippen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["00c9287a08492bcecb9cfadf8b696b49b062b61358da1d0921eb6edc1bdeb360",
+# "contextual:f465f39909493f917747adc28f9f83ad5feeacac7e25aee2dddb8601c463eb7b"]]
+#: src/widgets/SettingsDialog.qml:133
+msgid "Tab Title"
+msgstr "Titel der Registerkarte"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["1fb4119c7cd583b7bd0cbaf9d470aaed30e994aa14bda9f4723a87a111c5acf7",
+# "contextual:d2841d21bd06322427da1022bb86552055448d4c736a98eb45c8243086bc92a6"]]
+#: src/widgets/SettingsDialog.qml:53 src/widgets/SettingsDialog.qml:197
+msgid "Tasks"
 msgstr ""
+"Aufgaben – Benachrichtigungen und Schutzmechanismen für laufende Prozesse"
 
-#: src/widgets/TutorialDialog.qml:122
+#: src/widgets/SettingsDialog.qml:165 src/widgets/TutorialDialog.qml:96
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/widgets/SettingsDialog.qml:121
+msgid "Translucency"
+msgstr "Transparenz"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["7a16d63f11bd2eb1a7b144c2333d0df2f8958fe9483941d68298e898f4b0a3e0",
+# "contextual:7e446209fdd1a1bbb86a0c2c9ed6397ab68b3cc459b7c6b5bf8ccd640cb58eaa"]]
+#: src/widgets/SettingsDialog.qml:122
+msgid "Translucent background."
+msgstr "Durchsichtiger Hintergrund"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["127de7cb9fd0998aff69589c7424184abc21fdefefb18c0add7840b16020bb37",
+# "contextual:d14f0ceb5975d02c14536623e16d39cfbca9364647ea0a1dde212d02e7771cca"]]
+#: src/widgets/TutorialDialog.qml:200
+msgid "Two Fingers Left and Right"
+msgstr "Zwei Finger links und rechts"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ed16527abbf53609b10d6163bf6e42259a0016d310d22228c68e0239e8a81e14",
+# "contextual:a9fbdeffe59dcddeb22a033eb9cc9d020bc12679b8703d3d22ebeecd91a96765"]]
+#: src/widgets/TutorialDialog.qml:172 src/widgets/TutorialDialog.qml:209
+msgid "Up"
+msgstr "Nach oben"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["83d4280aac93c4ed9e2579ce9a659669f4a1e57860f14c29d7e72696f2afd4e4",
+# "contextual:b9ee956339a2ea2aa7c194f1685d1b491e8e04f55ea70a1e1af6bff31d664ac9"]]
+#: src/widgets/TutorialDialog.qml:164
+msgid "Up and Down"
+msgstr "Nach oben und unten"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ccb27f03f03ed86659485a95d9940964513549cc06cff298b8dae691cf3b6762",
+# "contextual:c701df47bf072cd3de427f6fc4f7caa9237ef51df4d84d50ce26c5930f83f0c5"]]
+#: src/widgets/TerminalLayout.qml:61
+msgid "View"
+msgstr "Anzeigen"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["ea4f1598a9d7db167625c174caad31c7e3ef05e64e6e012fc535a98090d56828",
+# "contextual:2ff00119b2a08c76dbced75a3cab352ab38a41a497463b9d3e2316bd4a2d3eb4"]]
+#: src/main.cpp:44
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr "© %1 Hergestellt von Nitrux | Mit MauiKit entwickelt"
+
 #, kde-format
-msgid "Left & Right"
-msgstr ""
+#~ msgid "Camilo Higuita"
+#~ msgstr "Camilo Higuita"
 
-#: src/widgets/TutorialDialog.qml:123
 #, kde-format
-msgid "Swipe left or right to move through the command line to edit."
-msgstr ""
+#~ msgid "Split"
+#~ msgstr "Teilen"
 
-#: src/widgets/TutorialDialog.qml:128
 #, kde-format
-msgid "Two Fingers Left & Right"
-msgstr ""
+#~ msgid "Tutorial"
+#~ msgstr "Einführung"
 
-#: src/widgets/TutorialDialog.qml:129
 #, kde-format
-msgid "Swipe up or down with two fingers to scroll."
-msgstr ""
+#~ msgid "Alerts"
+#~ msgstr "Warnungen"
 
-#: src/widgets/TutorialDialog.qml:140
 #, kde-format
-msgid "Create"
-msgstr "Erstellen"
+#~ msgid "Running Task"
+#~ msgstr "Laufende Vorgänge"
 
-#: src/widgets/TutorialDialog.qml:141
 #, kde-format
-msgid "Create a new command shortcut to quickly trigger actions."
-msgstr ""
+#~ msgid "Color"
+#~ msgstr "Farbe"
 
-#: src/widgets/TutorialDialog.qml:145
 #, kde-format
-msgid "Add"
-msgstr "Hinzufügen"
+#~ msgid "Switch between light and dark colorscheme."
+#~ msgstr "Zwischen hellem und dunklem Farbschema umschalten."
 
-#~ msgid "Close"
-#~ msgstr "Schließen"
+#, kde-format
+#~ msgid "Light"
+#~ msgstr "Hell"
+
+#, kde-format
+#~ msgid "Dark"
+#~ msgstr "Dunkel"
+
+#, kde-format
+#~ msgid "Adaptive"
+#~ msgstr "Adaptiv"
+
+#, kde-format
+#~ msgid "Adaptive Color Scheme"
+#~ msgstr "Adaptives Farbschema"
+
+#, fuzzy, kde-format
+#~ msgid "Save as Command"
+#~ msgstr "Neuer Befehl"
+
+#, kde-format
+#~ msgid "Open the find bar."
+#~ msgstr "Die Suchleiste öffnen."
+
+#, kde-format
+#~ msgid "Switch"
+#~ msgstr "Wechseln"
+
+#, kde-format
+#~ msgid "Create"
+#~ msgstr "Erstellen"
+
+#, kde-format
+#~ msgid "Add"
+#~ msgstr "Hinzufügen"
 
 #, fuzzy
-#~| msgid "© 2019-%1 Maui Development Team"
 #~ msgid "© 2019-2023 Maui Development Team"
 #~ msgstr "Copyright © 2019-%1 Maui-Entwicklerteam"
 

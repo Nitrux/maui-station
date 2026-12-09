@@ -1,0 +1,433 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the maui-station package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: maui-station\n"
+"Report-Msgid-Bugs-To: https://github.com/Nitrux/maui-station/issues\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: src/main.qml:504
+msgid "%1 pane"
+msgid_plural "%1 panes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/main.qml:492
+msgid "%1 terminal pane"
+msgid_plural "%1 terminal panes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/widgets/SettingsDialog.qml:248
+msgid "1,000 Lines"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:207
+msgid "2 Fingers"
+msgstr ""
+
+#: src/main.qml:994
+msgid ""
+"A process is still running. Are you sure you want to interrupt it and close "
+"it?"
+msgstr ""
+
+#: src/main.qml:207 src/main.qml:707
+msgid "About"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:58
+msgid "Ask before closing a tab or split that still has a running task."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:141
+msgid "Auto"
+msgstr ""
+
+#: src/main.qml:376
+msgid "Bookmarks"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:185
+msgid "Change the color scheme of the terminal."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:242
+msgid ""
+"Choose whether to keep no scrollback, 1,000 lines, or an unlimited history."
+msgstr ""
+
+#: src/main.qml:993 src/main.qml:1000
+msgid "Close"
+msgstr ""
+
+#: src/main.qml:238
+msgid "Close Pane"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:59
+msgid "Close Tab"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:184
+msgid "Color Scheme"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:57
+msgid "Command"
+msgstr ""
+
+#: src/widgets/TerminalLayout.qml:89
+msgid "Command '%1' has finished in tab: %2"
+msgstr ""
+
+#: src/main.qml:368
+msgid "Commands"
+msgstr ""
+
+#: src/main.cpp:42
+msgid "Convergent terminal emulator."
+msgstr ""
+
+#: src/main.qml:853
+msgid "Ctrl Modifiers"
+msgstr ""
+
+#: src/main.cpp:46 src/main.cpp:47
+msgid "Developer"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:155
+msgid "Directory"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:211
+msgid "Display"
+msgstr ""
+
+#: src/main.qml:1044
+msgid "Do you want to restore the previous session?"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:173 src/widgets/TutorialDialog.qml:210
+msgid "Down"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:89
+msgid "Edit"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:52
+msgid "Edit Command"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:68
+msgid "Edit a command shortcut"
+msgstr ""
+
+#: src/widgets/Terminal.qml:191
+msgid "Email"
+msgstr ""
+
+#: src/main.qml:871
+msgid "Favorite"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:19
+msgid "Filter/Add"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:103
+msgid "Find"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:76
+msgid "Finished Task"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:18 src/widgets/SettingsDialog.qml:216
+msgid "Font"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:217
+msgid "Font family and size."
+msgstr ""
+
+#: src/main.qml:835
+msgid "Function Keys"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:34
+msgid "General"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:241
+msgid "History Size"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:63
+msgid "Include any arguments to pass to the shell."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:249
+msgid "Infinite"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:117
+msgid "Interface"
+msgstr ""
+
+#: src/helpers/keyshelper.cpp:215
+msgid "Interrupt"
+msgstr ""
+
+#: src/helpers/keyshelper.cpp:216
+msgid "Kill"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:190
+msgid "Left"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:182
+msgid "Left and Right"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:229
+msgid "Line Spacing"
+msgstr ""
+
+#: src/main.qml:891
+msgid "More Signals"
+msgstr ""
+
+#: src/main.qml:558
+msgid "Move Left"
+msgstr ""
+
+#: src/main.qml:571
+msgid "Move Right"
+msgstr ""
+
+#: src/main.qml:844
+msgid "Nano"
+msgstr ""
+
+#: src/main.qml:862 src/widgets/TutorialDialog.qml:157
+msgid "Navigation"
+msgstr ""
+
+#: src/main.qml:611 src/main.qml:752 src/widgets/TutorialDialog.qml:41
+msgid "New Tab"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:139
+msgid "Next Split"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:107
+msgid "No Commands"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:198
+msgid "Notifications and safeguards for running processes."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:247
+msgid "Off"
+msgstr ""
+
+#: src/widgets/Terminal.qml:175
+msgid "Open Current Location"
+msgstr ""
+
+#: src/main.qml:816
+msgid "Open a new tab or split view to start exectuing commands."
+msgstr ""
+
+#: src/main.qml:620 src/main.qml:761
+msgid "Pane Actions"
+msgstr ""
+
+#: src/main.cpp:69
+msgid "Pass an argument to the command."
+msgstr ""
+
+#: src/helpers/keyshelper.cpp:214
+msgid "Pause"
+msgstr ""
+
+#: src/widgets/TerminalLayout.qml:97
+msgid "Pending Process"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:148
+msgid "Process"
+msgstr ""
+
+#: src/widgets/TerminalLayout.qml:88
+msgid "Process Finished"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:57
+msgid "Protect Running Tasks"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:79
+msgid "Remove"
+msgstr ""
+
+#: src/main.qml:1043
+msgid "Restore"
+msgstr ""
+
+#: src/main.qml:1042
+msgid "Restore Session"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:171
+msgid "Restore previous session on startup."
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:191
+msgid "Right"
+msgstr ""
+
+#: src/main.qml:815
+msgid "Run a Command"
+msgstr ""
+
+#: src/main.cpp:66
+msgid "Run a command in a new terminal tab."
+msgstr ""
+
+#: src/widgets/TerminalLayout.qml:98
+msgid "Running process '%1' has been inactive for more than 30 seconds."
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:67
+msgid "Save"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:170
+msgid "Save Session"
+msgstr ""
+
+#: src/main.qml:669 src/main.qml:772
+msgid "Search"
+msgstr ""
+
+#: src/widgets/Terminal.qml:201
+msgid "Search Web"
+msgstr ""
+
+#: src/main.cpp:72
+msgid "Set the terminal working directory."
+msgstr ""
+
+#: src/main.qml:201 src/main.qml:701 src/widgets/TutorialDialog.qml:77
+msgid "Settings"
+msgstr ""
+
+#: src/main.qml:193 src/main.qml:693 src/widgets/TutorialDialog.qml:26
+msgid "Shortcuts"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:77
+msgid ""
+"Show a toast and send a system notification when a running task finishes."
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:96
+msgid ""
+"Show an alert when a running task has produced no output for more than 30 "
+"seconds."
+msgstr ""
+
+#: src/main.qml:179
+msgid "Show tabs"
+msgstr ""
+
+#: src/main.qml:880
+msgid "Signals"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:95
+msgid "Silent Process"
+msgstr ""
+
+#: src/main.qml:228
+msgid "Split Down"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:121
+msgid "Split Focused Pane"
+msgstr ""
+
+#: src/main.qml:220
+msgid "Split Right"
+msgstr ""
+
+#: src/widgets/CommandShortcuts.qml:108
+msgid "Start adding new command shortcuts"
+msgstr ""
+
+#: src/main.cpp:40
+msgid "Station"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:171 src/widgets/TutorialDialog.qml:189
+#: src/widgets/TutorialDialog.qml:208
+msgid "Swipe"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:133
+msgid "Tab Title"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:53 src/widgets/SettingsDialog.qml:197
+msgid "Tasks"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:165 src/widgets/TutorialDialog.qml:96
+msgid "Terminal"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:121
+msgid "Translucency"
+msgstr ""
+
+#: src/widgets/SettingsDialog.qml:122
+msgid "Translucent background."
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:200
+msgid "Two Fingers Left and Right"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:172 src/widgets/TutorialDialog.qml:209
+msgid "Up"
+msgstr ""
+
+#: src/widgets/TutorialDialog.qml:164
+msgid "Up and Down"
+msgstr ""
+
+#: src/widgets/TerminalLayout.qml:61
+msgid "View"
+msgstr ""
+
+#: src/main.cpp:44
+msgid "© %1 Made by Nitrux | Built with MauiKit"
+msgstr ""
