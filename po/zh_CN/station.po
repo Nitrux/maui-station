@@ -22,7 +22,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["21b5d68d8c81223e9f3e6629977aa0cf2fef2bf30f4809a6ad4af5a7bf981552",
-# "contextual:9515ae0fe9e005815fd35743b723498cd20a255c91f3f5a628824c18260f236b"]]
+# "contextual:829a5ab7e0ab63218d8afe63d6d94f5f830699aafa931ecca3a25fd29d1b2476"]]
 #: src/main.qml:504
 msgid "%1 pane"
 msgid_plural "%1 panes"
@@ -31,7 +31,7 @@ msgstr[0] "“%1 pane”"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["eccdeab07dd3d1b960cabb13063aef96afd0f90f2a1667c025699dedd0dcd763",
-# "contextual:3e8ea2e6aee94aeaee3ed11948071a309c41cbc92055a493a30f0ec43c9953bb"]]
+# "contextual:d5f3bba5cb7ba9da46a2e8859bb507e3dddd858f0fb8ec77f49ada2ef0d180a1"]]
 #: src/main.qml:492
 msgid "%1 terminal pane"
 msgid_plural "%1 terminal panes"
@@ -39,50 +39,50 @@ msgstr[0] "“%1终端窗格”"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["894a4f081551a8585a263193f01e0a0cf714cb62206576c504993b599edcea37",
-# "contextual:80aab73d83168d5d3db6b2b01cd6631373899303cddae2f2e5bf33c3b70717ee"]]
+# [["0a7575c5f9eed454ee0ad7c6a055707fb2623ce9c2a60298cd9b8d96f42e310a",
+# "contextual:9d3c5f8da92ec28cc086cac8e104ac6d3544a0a8d12aed064a72eba07c6fa260"]]
 #: src/widgets/SettingsDialog.qml:248
 msgid "1,000 Lines"
-msgstr "1,000 行"
+msgstr "1,000行"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ba69c0983f8db525525685df86aad009460344e575d5cca810cad440afa2d472",
-# "contextual:c166a1abf0a2ea52a878821641da7bebc5f2b25c99487fdee14dadfc6475e3bd"]]
+# "contextual:6dc0436c9608b7297f4f8ed4588155d9bedf799da55d526d92d2c3e55bee3be9"]]
 #: src/widgets/TutorialDialog.qml:207
 msgid "2 Fingers"
 msgstr "两指操作"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["62b311a11ba99bc9f890662046a1d387f18ff57b07431b86fc0995c621d663e2",
-# "contextual:9dfadb135fe5dc5c197aaee48dcbd81ebb71ccf4417067011a27cbeebf500c10"]]
+# [["c2eecf5146e300951a1f4b5621f594d42abb44a01e4cd772417cb65850ec1d31",
+# "contextual:c75ef86207a246c8ac435e833f695096c34c1253b982de0b6ae17790c1019aa0"]]
 #: src/main.qml:994
 msgid ""
 "A process is still running. Are you sure you want to interrupt it and close "
 "it?"
-msgstr "一个进程仍在运行。您确定要中断它并关闭它吗？"
+msgstr "还有一个进程正在运行。您确定要中断它并关闭它吗？"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["52d25a9e30ba94f1fd31be6b2c885f95566ace7516e4351333d96a9fa3d5689e",
-# "contextual:37556a1d8c54559a2a376de629c0b59cb89e202e410ad46d13beadf84d85a0f0"]]
+# "contextual:ff11dbd2b15f8099a40588af9129563fda437ad7f4740eaeca32b8cc900bf5d6"]]
 #: src/main.qml:207 src/main.qml:707
 msgid "About"
 msgstr "关于"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["ed6669b1cf86ce6a90946fdffb83827210d9dd0ad65abf33c4e6ce7d97688c07",
-# "contextual:997450c01df35905587a9e37e1f3eaef46e907fc930a5384086239c49f4c3df7"]]
+# [["a08c20dbe1833a8c042d993e5edb1edfff656aebc5af567ec504e6458803f975",
+# "contextual:f383697266e7686c080c53353b51c1911266f04009b27c71db9ddc3bea663e52"]]
 #: src/widgets/SettingsDialog.qml:58
 msgid "Ask before closing a tab or split that still has a running task."
-msgstr "在关闭仍包含正在运行的任务的标签页或分割窗口之前询问"
+msgstr "在关闭仍包含正在运行的任务的标签或窗口之前，请先询问。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7eb336e42cb5076b0eac0305418ecd8ff2833ad84645aedbe0d315ac017c798b",
-# "contextual:ac3f7f5c66929add3fb6fa4ad7f12f583bd627d4f982a4b409e50818e2f56170"]]
+# "contextual:5bda84f7a38c84a560753a504dafeefe6e7c12377271d5301d380ad24134aa5c"]]
 #: src/widgets/SettingsDialog.qml:141
 msgid "Auto"
 msgstr "自动"
@@ -93,41 +93,41 @@ msgstr "书签"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9aa29011f75b3aab393a8948ada71934dbf76326e2f28b2eb2f2db7731084d8a",
-# "contextual:7cdf4f81c57406db5ab9d00bfcb0dc4a85009a6eb1e554ade56bb36625290667"]]
+# [["db7e1fd38d2e9b808f1bb95d7d7ae587294860866339ae58bf0b02ef927f413f",
+# "contextual:a2b4197c304570356f113c01fa2e8062f040e0829b6ede28a4ca1083d503c017"]]
 #: src/widgets/SettingsDialog.qml:185
 msgid "Change the color scheme of the terminal."
-msgstr "更改终端的颜色方案"
+msgstr "更改终端的颜色方案。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["fb0d3edd62a71504e12b13b201593b5c4ffb3ebd17963ee5e9bceaacd3293880",
-# "contextual:80c9e9f65d58c8e7539a842a4ecaa7cebef3bb8fd44b7a3c42ac49530cb622cf"]]
+# [["e748f75ea23e62a34bca2b9b577e72ef24712fa5366192c68d1dc3a3b5cf99b6",
+# "contextual:2464e28eff0c305ed1d77da3fbacc2a268ea9e606610fdf1ec2a079d20ab6d72"]]
 #: src/widgets/SettingsDialog.qml:242
 msgid ""
 "Choose whether to keep no scrollback, 1,000 lines, or an unlimited history."
-msgstr "选择是保留无滚动历史记录、1,000 行历史记录还是无限历史记录"
+msgstr "选择是保留无滚动条、1000行历史记录，还是无限历史记录。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3fd47edce45b3603d4192f61dbf3e51162589b0951042a18d244132ac92e7bb7",
-# "contextual:2a07f676ca0a6d4830e8f564e0c1c89449f013f1cee05a09e5db12f6c28b25b3"]]
+# "contextual:356c48cd8c646c42a8dbe8800a3a59c6a443a4c2b3d6fcf6ba6518a102a0b26d"]]
 #: src/main.qml:993 src/main.qml:1000
 msgid "Close"
 msgstr "关闭"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e453bb7ac8e1856af3f803a21f6cc8b1b33e6c796bb027aadf58422f3cb68845",
-# "contextual:ec1cfe36757f52428b55d7f6d2fba0135d1d770f7a08cb9ee41069a668bc36f8"]]
+# [["df14034655b7c74bb1ede511a4fc1c94c9f9dcc38ff79ddee71d750594a4deb9",
+# "contextual:591abdba76b8b9e537e17c82813a8b8a62e61d8332029c5826b40938931cc431"]]
 #: src/main.qml:238
 msgid "Close Pane"
-msgstr "关闭面板"
+msgstr "关闭窗格"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["83deaec053e921ce7cdb541bc07aaa81574d8faa07463d275026153428ec2c7e",
-# "contextual:18f088b2dbc49d66856204c85d5cac3b8125e4ebc1a5ec40cf290551e055b480"]]
+# "contextual:ddd11379690427b651562d232d2336d4d1e58e4af758a8e2cee77b7706d3106b"]]
 #: src/widgets/TutorialDialog.qml:59
 msgid "Close Tab"
 msgstr "关闭标签页"
@@ -135,7 +135,7 @@ msgstr "关闭标签页"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4449d5f9b0ba4b8f085e1c0894c790e4f99430585d68583309a9e392c41718a3",
-# "contextual:c4fed9b5df5b431ad0756d4e0978919460b413a507284c5850472993cf000716"]]
+# "contextual:76a573a30774419c0fe5ea71922da871c6f1440f4ebb99f980134b8e9ff1a0be"]]
 #: src/widgets/SettingsDialog.qml:184
 msgid "Color Scheme"
 msgstr "颜色方案"
@@ -143,23 +143,23 @@ msgstr "颜色方案"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["928f87d4507bf9a0085474e308949fb1f089a3baa288fddbdc1087927fbcdfba",
-# "contextual:33aa04404d0fbd86f4b00bd5d661e212dd63afc9e056409d295916f890b00bf4"]]
+# "contextual:33ad10815974bf5e344ad15228daf1f767202945722e7ba3e9c49c1eb55c1f31"]]
 #: src/widgets/CommandShortcuts.qml:57
 msgid "Command"
 msgstr "命令"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f820327ebf0820de367e7abc9322e2898efb01b6a2a6f888c90dcda7123ea477",
-# "contextual:d068bfdc47390fc69436818c36e50e4c271d50212bda026d875bb3632201abb9"]]
+# [["a5699d215122c36f71223a16acbf08f4807874d6d778b237d4631eaf478c8fa0",
+# "contextual:51be0a77a2d7688129d77787bd93065c840de93a08df2fda3c429072bde7802c"]]
 #: src/widgets/TerminalLayout.qml:89
 msgid "Command '%1' has finished in tab: %2"
-msgstr "命令 '%1' 已在标签页 %2 中完成"
+msgstr "命令‘%1’已在标签页%2中完成执行"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["928f87d4507bf9a0085474e308949fb1f089a3baa288fddbdc1087927fbcdfba",
-# "contextual:d8c0afeaeda55b28286154730153ccaf5e313b8adcbb934dafb46e2b657e79bf"]]
+# "contextual:eb456d5f25b54ab565721d92ddd2da716644930d0f499d6f0731837aa517a3bc"]]
 #: src/main.qml:368
 msgid "Commands"
 msgstr "命令"
@@ -167,23 +167,23 @@ msgstr "命令"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f372d6889cf227b834289e1497db509203d0a9975a58c7b93b15a9634322fa0e",
-# "contextual:fa5aa53018550079328873cc0f73030cd926911b3ecb09c93f6792d57c51e167"]]
+# "contextual:2f5f0a5ed3de4da63f8d8de408df8135dcd92a83b0034a7f47ab9f2729e0154a"]]
 #: src/main.cpp:42
 msgid "Convergent terminal emulator."
 msgstr "融合终端模拟器。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["949ab5f88da7ad1c495feb77f917b1ad7437a079fba5e77312aa9e6fd02661a7",
-# "contextual:eab280fa9d88a4a541a6092d19507b16a6323e9c6164bb64ad3a0e512ad66172"]]
+# [["52fe1af759d281e14252164c0430b75ba2658876213f47b975d2517312969392",
+# "contextual:70c5890951b7151f30a9724545f3ade22e5d2e8accc780834782c05a81850b5a"]]
 #: src/main.qml:853
 msgid "Ctrl Modifiers"
-msgstr "Ctrl修饰键"
+msgstr "控制修饰符"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["38084d301e3f1a31f3d1b97e95454b22615eeb3fd9d79713a8a3e64099d24f9e",
-# "contextual:19e295a05dd9ffaebbc958185f2d84c22a6e486a9a4c2f44cf7c8b1d0a6737da"]]
+# "contextual:8dd3a522abce345033986d5db667a25bd9f1503da39ed464d666e8fa629bf777"]]
 #: src/main.cpp:46 src/main.cpp:47
 msgid "Developer"
 msgstr "开发者"
@@ -191,7 +191,7 @@ msgstr "开发者"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["52daa71ebc31058156b21dc21c01ed18eb4e9a723749259cacd1558afe32dfea",
-# "contextual:99d1943bb90a8127fc1d54a4040d722c03c943dc654d0772cd6244ed554ec58f"]]
+# "contextual:5d3a38a2d279f56acd8cb12f5bc86a371d3a7943b12983d444c2bfa7db4318c5"]]
 #: src/widgets/SettingsDialog.qml:155
 msgid "Directory"
 msgstr "目录"
@@ -199,23 +199,23 @@ msgstr "目录"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4e1449e7d5e505938ac1d0b7c392f67850ade1cd95cc7daa4e276889fa70a1f5",
-# "contextual:0c903bb60d13717b77a35c3c2832d44def41e5d843cb91e0216f2a0692f7a8bf"]]
+# "contextual:e5f1e087a9a941c757f0c712f93baf09ad5346b2a51f03f764c3005ee4db2a7f"]]
 #: src/widgets/SettingsDialog.qml:211
 msgid "Display"
 msgstr "显示"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["4f306f2f08b3684f866e56af556f1ef4b6540233efa170ecd211e7b266aec02b",
-# "contextual:e17f2dccdc94e428fb0819c816a969037025edeae0b576e55a60d4c4fe200837"]]
+# [["58f1f69467db88bf23c23b8a48d13dd823f6f43f1ffbfdf6ae1944c4befdef89",
+# "contextual:020b6bdecfa7d6e356a67b0459b4a8f31453f75d0b2f23dcaa6854a116a3186f"]]
 #: src/main.qml:1044
 msgid "Do you want to restore the previous session?"
-msgstr "您是否要恢复之前的会话？"
+msgstr "您是否想要恢复之前的会话？"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["967a206e3aa79adab548a294ba4d4d64a8d4b250f71abe14a23e8ba3f6312fde",
-# "contextual:b378052f0fbe3565ee9c9bfe4a7b1bb1e0d63b152c490493efbde5e53499d9f4"]]
+# "contextual:66979bbd79be56774da65d6713b1c0eb4d739cb421ff19c9a7dbed3c593ede76"]]
 #: src/widgets/TutorialDialog.qml:173 src/widgets/TutorialDialog.qml:210
 msgid "Down"
 msgstr "向下"
@@ -223,31 +223,31 @@ msgstr "向下"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["051836569928a9f91145a70e00b212b62a06c21a97d2d828cb75acd3fbe851b9",
-# "contextual:f8542e304ccc447493308d1b6fdc9df2cac49ea1e723d34c0e1cd3094a910ed9"]]
+# "contextual:1adc32455e010bfd4a6df45a7a8cd099c732177526b8169fe602f231365a33ec"]]
 #: src/widgets/CommandShortcuts.qml:89
 msgid "Edit"
 msgstr "编辑"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d8f9b2b6a276144ec7a3d38f14a06823725062eee74bb778005979bc6bf99ab6",
-# "contextual:30541d369dc1e637153eaea6baede2eea3c27532c46ca78c8eac1a9afb8cfe80"]]
+# [["9ea7f032d0f39abead9949ba293457fb2b44fd2a18901a3ada8e01020d65a821",
+# "contextual:e976c4abd746ba7af80e8bd36768aa4206152a813a1e0f73f1946be2943a240f"]]
 #: src/widgets/CommandShortcuts.qml:52
 msgid "Edit Command"
+msgstr "编辑命令"
+
+# Machine translated by TolkTolk.
+# TolkTolk records:
+# [["d8f9b2b6a276144ec7a3d38f14a06823725062eee74bb778005979bc6bf99ab6",
+# "contextual:b29c7a955fa658f8664003c3596664103c51949cab5fc8326a5c9f47013ea227"]]
+#: src/widgets/CommandShortcuts.qml:68
+msgid "Edit a command shortcut"
 msgstr "编辑命令快捷键"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["de567f9f39ecc8199c61859c48d44baeac456a632e7ee63102d760726d53e86a",
-# "contextual:4e65d82bbcba17f94ae1b65d40c967a8c3d4693bb56fc33a87b121491f7a0b3d"]]
-#: src/widgets/CommandShortcuts.qml:68
-msgid "Edit a command shortcut"
-msgstr "编辑命令快捷方式"
-
-# Machine translated by TolkTolk.
-# TolkTolk records:
 # [["1b2714b812d42f77857cb5112675890886f9bb03622b8714d5bd3174b077ce8c",
-# "contextual:ab4cd33168d8368c9f331ec4cbd162a586421775830bfb7d5ff4250533293953"]]
+# "contextual:e6955a47d27e3b4167d5b3880c0e0b9f2a36ae1a6a9164767a47382fb0d46307"]]
 #: src/widgets/Terminal.qml:191
 msgid "Email"
 msgstr "电子邮件"
@@ -255,7 +255,7 @@ msgstr "电子邮件"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["60a53514eb9228a2cee1e6914eb36819fd13716e5df64eb5e9dd1868ebda5a0b",
-# "contextual:0da63950104efdf215d8dd6a95584b3cd91f9a5d36f3ba6df23520a98e5aa53b"]]
+# "contextual:346d11282ed82e154486ff8afaadb2deb50acfa237482c026bb069df1051d296"]]
 #: src/main.qml:871
 msgid "Favorite"
 msgstr "收藏"
@@ -267,7 +267,7 @@ msgstr "过滤/添加"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3003318e729a860b606ed5cfb6498af51c048b943c922f488c1ecd81fd0aa982",
-# "contextual:aff2e26d29a2702512097d3df2db28476b8e035f764ce6af31aa64ca3775f698"]]
+# "contextual:4891ab974f0a27b26abcc15e60af3b1f7dafcaea326e065634856ca99bffcfbb"]]
 #: src/widgets/TutorialDialog.qml:103
 msgid "Find"
 msgstr "查找"
@@ -275,7 +275,7 @@ msgstr "查找"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["cdac7c630b35da06c399afe2c4cf9bec85ab102b96ea37d168d7fbdede75a9aa",
-# "contextual:18bd0c973831dc6dc8f4c6438363f1c009f155e401c85a8cf682abf32f455744"]]
+# "contextual:aba0172db6a9d946de8d7d5ee9622744ada31d7d1007bf5bbec69bee09209fb7"]]
 #: src/widgets/SettingsDialog.qml:76
 msgid "Finished Task"
 msgstr "已完成任务"
@@ -283,7 +283,7 @@ msgstr "已完成任务"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["078838da4218490b632f45a3cf74015fe030dd9d833c3db6e2fbe4b692616ecc",
-# "contextual:d2c096f41a1fbaffac523353127e0ed7fc6abf4fd9be4acf64fdd9b45d28d890"]]
+# "contextual:803fdba811785c5c55f066ddf342c22013341bb50d38186538099bd3405249d8"]]
 #: src/widgets/SettingsDialog.qml:18 src/widgets/SettingsDialog.qml:216
 msgid "Font"
 msgstr "字体"
@@ -291,7 +291,7 @@ msgstr "字体"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["0e2852697d3ff7da276082ef8f2be7d38425f0f603cd2b554ce52fb1a832b3c9",
-# "contextual:e1a929e0c2d9e0041c3b50b7955b0bb46cd9cd08eb74499aa3bb66ec8ebf51fe"]]
+# "contextual:e5a8836a4d8dbb98621d8066a2c952df46b925616d4e9aa67e111eea38dafb6d"]]
 #: src/widgets/SettingsDialog.qml:217
 msgid "Font family and size."
 msgstr "字体系列和大小"
@@ -299,39 +299,39 @@ msgstr "字体系列和大小"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f65cd7d73858e365b0d393b5c079be15371342ccb129e4866f82b0210c92d7e3",
-# "contextual:94bc56bac014a6bc9dd2be9526ae704670bea79c38a67a2cf6b8bd2d18e71fe0"]]
+# "contextual:3e8e3be6f29f27faf372aa5c15b401c2654b0547f07f54cb002b0fb971884e0c"]]
 #: src/main.qml:835
 msgid "Function Keys"
 msgstr "功能键"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["40fae00b7c6d8ac0cd85538a3e7fc83236c89bbcdb12577e1eb8b522b739dd77",
-# "contextual:245052369a3faefe02807cbdc5d970eafcd6c3d6d11e20f405906ece4ba7a036"]]
+# [["835b700e028c9b20ed2af3f3dcaac3ec92697377c637f492707e6eb3077b105f",
+# "contextual:2db2b8cf65ba8e1cee925d452f8783a6fd5863c010093708a8e587360765db7f"]]
 #: src/widgets/TutorialDialog.qml:34
 msgid "General"
-msgstr "常规"
+msgstr "通用"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["da244b13ebbdf03a15b23161934dec2fc1730273cfea186cdb3823ea480b451d",
-# "contextual:4a4e0200bdbc0ee4a3ab58c3e7db10f1888438a401282eebb05dbf7f0ba74bd0"]]
+# "contextual:8da1de1ac481c3b5c667d799c98b0ba99f9c449da323415c7c025328b9bdf116"]]
 #: src/widgets/SettingsDialog.qml:241
 msgid "History Size"
 msgstr "历史记录大小"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["d3864f47c7cae4361f07af312f080a9353c9fb3482c06ee05b49f6ee4cb88c8d",
-# "contextual:848d5ad08722d00bc698aef00bf0f617bdba3cef8c05c0704c84f75619112ca7"]]
+# [["68dd8210d5ab01ff7ab357e9974350c8931be0d7196286489503c739a97bcf3c",
+# "contextual:e965ee6b6a898e5736acb817bc9ba93aa9bee25126e03e9440f88f28a2671086"]]
 #: src/widgets/CommandShortcuts.qml:63
 msgid "Include any arguments to pass to the shell."
-msgstr "包含要传递给shell的任何参数"
+msgstr "可以输入任何要传递给shell的参数。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8651f50cc42532e3543e36a01dc906cff39c5474ff8f6427f1902841910c717e",
-# "contextual:a8375035c3d35bf35ebe3d6f4da2ea04b123c4976c5f2a5ffbd50fea675720b2"]]
+# "contextual:f56b1c6f0accabcabef561cb29c3e28685f2d27dcfc1232f92ad295844cf3a6c"]]
 #: src/widgets/SettingsDialog.qml:249
 msgid "Infinite"
 msgstr "无限"
@@ -339,7 +339,7 @@ msgstr "无限"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["785d65c70fde627af4bac4a224be4c25fa6972a28a407cbe3546e88f9878c59e",
-# "contextual:5b895a79f0074cacc4a46da47ab01e9317e90a1259d1ea7675ff15640b98a981"]]
+# "contextual:063c25addba7433cf94affe93ca800a5d9ebfe6f0ca1ee81261ed457fb00e270"]]
 #: src/widgets/SettingsDialog.qml:117
 msgid "Interface"
 msgstr "界面"
@@ -347,7 +347,7 @@ msgstr "界面"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f9d19345a067cbe11ff6311c4a4e200c6922207cdac5530e19eabbf5e792f7d1",
-# "contextual:a692c459bf30cd1a5d5d05ef3fcfe874fa6a25a6fb090068264961f081351bfd"]]
+# "contextual:dac78485e7354c01baaa0e5aa2eb6a0056eb183ce5c9aa894ecd9b68e58da590"]]
 #: src/helpers/keyshelper.cpp:215
 msgid "Interrupt"
 msgstr "中断"
@@ -355,31 +355,31 @@ msgstr "中断"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8637ac9558ff10931c4af0da6735233feabd229424d49ce1fa63a2d6706156de",
-# "contextual:43ac4dc1b22158e587f8e1cb49a49aa709bb6b238bf08eb7b4195f2c1d7e65bb"]]
+# "contextual:fbb2ffc44629aa916c63539ac4da4f2d2c654d21349e1d814698bcbf988cac54"]]
 #: src/helpers/keyshelper.cpp:216
 msgid "Kill"
 msgstr "终止"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["233b5e712d1788626bef78e78e23b15bf318708ca062b97a09de269f213620b4",
-# "contextual:111b8c5b76f5515ce007c0070b1d9b38253fe19eafede2573508e52b22eb379e"]]
+# [["e2e0c454e5d5318643907d75393de605324c1f69a554ae3d9efa2b6f2a6663b4",
+# "contextual:08cb7a7e1feeb118606ec326d8fa969d1bbcd39752e246f98a24522fd50844b2"]]
 #: src/widgets/TutorialDialog.qml:190
 msgid "Left"
-msgstr "向左"
+msgstr "左"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["453d08190ddc92eb126acab72bff02598f03bab68ce1d575f266aeeedcd84a15",
-# "contextual:d4cfc865fdbbe444cb9c61a0a55fcf8971d63f20923156f1aecc42a65310e789"]]
+# [["191e26b5d741e457a0c94b3e6605f7bb9c007028a5f1bb08978d40f2725f6668",
+# "contextual:6916853f92b3852e8cb98ceb237bc4e8943412bf3238808b1f6b3630d046857f"]]
 #: src/widgets/TutorialDialog.qml:182
 msgid "Left and Right"
-msgstr "左右滑动"
+msgstr "左右"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3a81c84fafb875ef36df5c406a266685c51472a6864f26628a090168777d2b8a",
-# "contextual:bc7f1abc060e97f3e655215dffcced4555130ab6e44817c8b8de8a63420865ea"]]
+# "contextual:8f522ea03a846aed7a9fdc9a206de7bf390adfb21ec0ff71ed599ec3aeac5d3d"]]
 #: src/widgets/SettingsDialog.qml:229
 msgid "Line Spacing"
 msgstr "行间距"
@@ -387,7 +387,7 @@ msgstr "行间距"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9d435bdb3c0f75ff536ff19aaca0e71e42938dd9d0534b21ab0c97949be3dfc6",
-# "contextual:b267b8a92b8ad32a6d05cb430442a61790220986cb611ee36e196dea9589508b"]]
+# "contextual:13934f82cb6bc069824681ca4a83c7b825cec92b8356372b2d6715ed182dc2bb"]]
 #: src/main.qml:891
 msgid "More Signals"
 msgstr "更多信号"
@@ -395,7 +395,7 @@ msgstr "更多信号"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1db768f6d992b8011350100938b99819af44cf57daaf71d136449dc7844fb67d",
-# "contextual:622e2a24b7845383bbc0bc3fff4a2e8d08cd2f31b7d8c6cdb17977a0d72f9c92"]]
+# "contextual:b7951e35c9d67a71ee9901f119af8b3ca84a3413252a3b787094217b649741b0"]]
 #: src/main.qml:558
 msgid "Move Left"
 msgstr "向左移动"
@@ -403,7 +403,7 @@ msgstr "向左移动"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5ac956dca0c5e9e8559ce9a1e438ed72ce6636d1130429deb7b077d39327f537",
-# "contextual:8b98a1434552a75218218faea0e91c3d99a2bfa97e70b78f474504ba5c6f78b2"]]
+# "contextual:3fb924828037948c2e8797d0c047dc7f890605a71ce8a903ac3a6fd61ab52227"]]
 #: src/main.qml:571
 msgid "Move Right"
 msgstr "向右移动"
@@ -411,7 +411,7 @@ msgstr "向右移动"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["73b0d32593714e9166d4a913f667e61716ea860897c77293a3863975f35e2c5b",
-# "contextual:7bc96ee2231a15cb600f798ee66f622c49aa52a6cf1368b2a8df3b9cc4e7cac6"]]
+# "contextual:443dcc729c6921beda419f6a7e764eae17199ba428b0531f6c3be45626908ce7"]]
 #: src/main.qml:844
 msgid "Nano"
 msgstr "纳米"
@@ -419,23 +419,23 @@ msgstr "纳米"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e72622fe470d04bc588375b9a788202c36a9a133eba8701f2ce12ecdb8924e0d",
-# "contextual:2ed6ad1ac7c31a11b16a01bcefba442437a7e46c72807be3206430b367ad3d98"]]
+# "contextual:05ac47ca1f6fe7b04703052a6c6043d757d5835b9b37064134f6e6b433cd0506"]]
 #: src/main.qml:862 src/widgets/TutorialDialog.qml:157
 msgid "Navigation"
 msgstr "导航"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9c5d341609cd80b79b605face45c475cc342cf1ebef569b612ed90dd1a614d5d",
-# "contextual:9a95d7e3e9841b385f0a7643b8e54ff087b70f330e62fc53f869eb4da4299407"]]
+# [["edd38dfc7fcf427972390867f9ef54e5afc719df13295879f1416ad238c90523",
+# "contextual:609a5e2ffc7a294dacd56284c1598732e044a7d45027b25d8923f8afb438bde6"]]
 #: src/main.qml:611 src/main.qml:752 src/widgets/TutorialDialog.qml:41
 msgid "New Tab"
-msgstr "新标签页"
+msgstr "新建标签页"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1a18e5bf518fb8a10be9b90ed69203377a4bde87de66b1becc1a108892bcead3",
-# "contextual:4e06113a5e74966897ca1bf1959e7a75332ebe66c69ed7f61312fd141785c472"]]
+# "contextual:548335d5c5ea4f06dc67caf132d83e75093ffc0aedf949a51d907d2dd1f44542"]]
 #: src/widgets/TutorialDialog.qml:139
 msgid "Next Split"
 msgstr "下一步分割"
@@ -443,23 +443,23 @@ msgstr "下一步分割"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b013d4870a9ff07a765619608e73308f7377a17802abb3f9714934f4f391e9ad",
-# "contextual:f7ac2cd2cb99e4ebba6861bdf9c60051daf9eed13a5566a884c88a8622dd1ea1"]]
+# "contextual:48c98d070c6698d29a0fcde06fd115061cfddf2a57ac44bd88fb2109f2119201"]]
 #: src/widgets/CommandShortcuts.qml:107
 msgid "No Commands"
 msgstr "没有命令"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7f49bf164c9038c9f6721326b980182cb32f171e10f096456dbe7fa969cdb5be",
-# "contextual:93905b8bc3139e4fdb2cf62a54b37593de5b2edbe42cc2273d3cc996a7f3c137"]]
+# [["0f3f182440b292e62d64047031ce5156e51f4ab9e8cfab2b1448c3d92eef950f",
+# "contextual:61dc05f98875edc537d7f40998764e859ee2c71d42b5d57554b2eec2722e1eca"]]
 #: src/widgets/SettingsDialog.qml:198
 msgid "Notifications and safeguards for running processes."
-msgstr "正在运行进程的通知和保护措施"
+msgstr "运行进程的通知与保护措施。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["3fd47edce45b3603d4192f61dbf3e51162589b0951042a18d244132ac92e7bb7",
-# "contextual:020d0a6fd5811d88acfca1f184126fe5c8f1beaeeb8b757b132e2323e415ea08"]]
+# "contextual:58833f1eb634ae272721f4d80c6a6d40b1a8ab2a85b9426a801153dc52b49fb9"]]
 #: src/widgets/SettingsDialog.qml:247
 msgid "Off"
 msgstr "关闭"
@@ -470,32 +470,32 @@ msgstr "打开当前位置"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["c9460e78981439563d885fbfbbe29332139ccc0bf0c6bdb4f94da3e1b908bbba",
-# "contextual:61a0ff08e51ea177e6eee0677611a9afe2d6683169155c6efd48d96e2d529682"]]
+# [["6cf54ca2f064dbf80e61f9a0ce089487f2ae1a7bfdd098dfe8de7300adf718a7",
+# "contextual:33a2309e8d0032acbf5fec65d6152d92e1252371401ff856b3c6f1db3907654c"]]
 #: src/main.qml:816
 msgid "Open a new tab or split view to start exectuing commands."
-msgstr "打开新标签页或分割视图以开始执行命令。"
+msgstr "打开一个新标签页或分割视图来开始执行命令。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["339932e08478fed77c6ad9e76431910a1a7d99a2d309b505a7851f6a91ae3e88",
-# "contextual:a27c0e2d219c1095d30166f5a5411d978ed11b9fce672c9d33ba28b1cec15b47"]]
+# [["99ea91d4dc43ee11b296491b039512e09dd9423f46d60fcc0866dfe7d4cfe9b1",
+# "contextual:2d3c047313d5954d9d5220d213e6e64c6ec98d59733ab3a07c4ee6301f344e4b"]]
 #: src/main.qml:620 src/main.qml:761
 msgid "Pane Actions"
-msgstr "窗格操作"
+msgstr "面板操作"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e82c4181e029f4ceed018c53d4a3691346b6a58682854f40ddf4804ec81e57f3",
-# "contextual:5a6bba72c7766667e0db3af8047b01407ca327431c5bbf64a7078e62566bf5c9"]]
+# [["62cf5512e0feccddd47e38eca5ee7cc2a168e6228293ef6640bffbff2b033c31",
+# "contextual:1445dc96e7ed7b88b4409360daf385936f3b0efcf266fb11adacb42f24122b12"]]
 #: src/main.cpp:69
 msgid "Pass an argument to the command."
-msgstr "向命令传递参数。"
+msgstr "向命令传递一个参数。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8d12fc0d4eb26021d93db693a076e474b8fc6e01f8808666744816c8ba72b746",
-# "contextual:9ce898b44be80de257254a7bc622527df621de46aff879a8506ea81be49e179f"]]
+# "contextual:790755c40e08539795fe186980cbeb82a07fa43d7bfb0bae2c9727211209ffcb"]]
 #: src/helpers/keyshelper.cpp:214
 msgid "Pause"
 msgstr "暂停"
@@ -503,7 +503,7 @@ msgstr "暂停"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["80399ebe5ffe604ff2e1837b71a08a3c1570fab5abe7e18825a40e302e358290",
-# "contextual:1d7b6d5685bbe4c95397e926f1fddb38ea6bab432a8d264192f40e1b722d60a4"]]
+# "contextual:9d89a55924a667e13542340df750fd2b0feaa46096a450db833d044451e3b979"]]
 #: src/widgets/TerminalLayout.qml:97
 msgid "Pending Process"
 msgstr "待处理进程"
@@ -511,7 +511,7 @@ msgstr "待处理进程"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9bfb43ada1f951f99e90bac9b26fbd7a143067fd022ff111bd43a3e45bf08de9",
-# "contextual:6b10df932cf0b72c66fbe3fcaa6a470358d381b316487c7fd1c31c22739c3eba"]]
+# "contextual:8b3936d8391ffe8d5f10292a6dd10e4c3041715258813ef4a7f7f9a240e373d6"]]
 #: src/widgets/SettingsDialog.qml:148
 msgid "Process"
 msgstr "进程"
@@ -519,7 +519,7 @@ msgstr "进程"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["994c033f422ac574849b00925a0449149763f9ba6841482f2011dccbe4e62128",
-# "contextual:036ae67b44cd592026a186649bc1826b1fd7d23890bd70ece83afcf5295c7ded"]]
+# "contextual:32a2e186554ab168a179150f434b8e774273fc4c8db96e12714efe53bda73a1f"]]
 #: src/widgets/TerminalLayout.qml:88
 msgid "Process Finished"
 msgstr "进程已完成"
@@ -527,7 +527,7 @@ msgstr "进程已完成"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f532e9ebb8bbf41dc10259ba4d34ed2117b094096add5354273b34657a41f03d",
-# "contextual:3705cf54d99fcec62307ed57bf1eff361cb83578700a4dbf038fece45a0a8db3"]]
+# "contextual:cf94aae86c4e3c0b565d7c418060e768bdae7f0cec6cb01a4f7a74d0d5db7c39"]]
 #: src/widgets/SettingsDialog.qml:57
 msgid "Protect Running Tasks"
 msgstr "保护正在运行的任务"
@@ -535,7 +535,7 @@ msgstr "保护正在运行的任务"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2f9daa828907b93ff8a00d41a16828e0c6388bf3a95dadf816c8ee9c3bdac37d",
-# "contextual:b4f35fcb320a8deeca697f70eea8e02620230e2f1c046f6a0efb1d8dfe18aa55"]]
+# "contextual:9b318b3ba1b1393f851ff3550dd602a8fa862e8e1c60f46a2dc283a3cbe330fb"]]
 #: src/widgets/CommandShortcuts.qml:79
 msgid "Remove"
 msgstr "删除"
@@ -543,7 +543,7 @@ msgstr "删除"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e0534b8a4e46a0cb5601d4da01910450a4ef2ffd6eacdc29c7312dcf7cfe0930",
-# "contextual:3bdf2742b74e83a64b1eda3c89df87bd1beabd353bab16fb5215cfdec1f87a65"]]
+# "contextual:41797518b6d6f4f608d3ee5a9f095360a6dfa5506298e2952a73b6ae75533cea"]]
 #: src/main.qml:1043
 msgid "Restore"
 msgstr "恢复"
@@ -551,23 +551,23 @@ msgstr "恢复"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["cbe48cfa3a55aeea5fafecd04ff503b456955da8ef755c9e8a86d6fd5632f739",
-# "contextual:0bed3180719736bd1fefd3f2d274d11ca21cf4b1b7e2f0938a21ea915f8338b1"]]
+# "contextual:812d23e72423e1875c7ff8079a5e45b5cb7e68113ea00d9aaf75178bb2cb2794"]]
 #: src/main.qml:1042
 msgid "Restore Session"
 msgstr "恢复会话"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1ebd9fd5672f0fc61966c5f70d3b2cbb4bd5906ffe7dc2c43a3584d901d8e56f",
-# "contextual:480105004ce37807a7b4df7e8f17a4365ead5821cf35aaab33da0664289b5d43"]]
+# [["f3a811b3892cec34307a6ce20ddce8c64c6035babf6dcd0d03ed06461600b261",
+# "contextual:d61481e9297b2bbe2f29bb7393a5d6dff2349c8b378c6013b34968489113210d"]]
 #: src/widgets/SettingsDialog.qml:171
 msgid "Restore previous session on startup."
-msgstr "在启动时恢复上一次会话"
+msgstr "启动时恢复上一次会话。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["14ab1f2bce0a87771f101516843032895bf8cf2905a5ce32f3e521c34f8dc350",
-# "contextual:e8eeec3f38df3a4ae7930c842ea84cad28f42107dc905eea3b4caa119a249f18"]]
+# "contextual:3f6ae1ef212d06699fd64a50627e1a5ff1af9a209fd5390a18191201cd50eef5"]]
 #: src/widgets/TutorialDialog.qml:191
 msgid "Right"
 msgstr "右"
@@ -575,23 +575,23 @@ msgstr "右"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e53f35dc006b8d4674548d2a8356bcba4895dcb357e49d554a9f477934c2757a",
-# "contextual:7cdfdc96b30da1b008cf450f7a1783772a46d9336f6e7fd32c250ecd40fde62f"]]
+# "contextual:ee0d97e6f52b836b46c710ae3800b640ad03f15efd8a2b8458be37d23e32b0b6"]]
 #: src/main.qml:815
 msgid "Run a Command"
 msgstr "运行命令"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["cd29813da8906f40be1135de205cfb8d76f51bdcd4e32f25d4590a32d9472ea4",
-# "contextual:c3cf1992eb0aa30467c6a0a156c2a46761f5debc7bd998df69eca7775e5bf85e"]]
+# [["52c390c9ba0e5723f5730ad7a5710a68457d0c8e9496de7dd8ad97df8d3d550b",
+# "contextual:cf78d1e51ffb09fe738a31c6692872eaac968503e7de56b1ba6ebf66f3e2f4ac"]]
 #: src/main.cpp:66
 msgid "Run a command in a new terminal tab."
-msgstr "在新的终端标签页中运行命令。"
+msgstr "在新终端标签页中运行命令。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8e4a3f83465f60e7923ac24bce7000e319e0a73765bc7dd4d697911ebd1e4cd9",
-# "contextual:0790d3f4217c4521fe6aa8d518c48297208e5319e8bef4f6c6607c4327e0f9e1"]]
+# "contextual:6ca375e1af56f5fab7008d6f8f8c810e38c50ecbce6c9ef66c06e9558f6e3023"]]
 #: src/widgets/TerminalLayout.qml:98
 msgid "Running process '%1' has been inactive for more than 30 seconds."
 msgstr "运行中的进程‘%1’已经超过30秒没有活动。"
@@ -599,7 +599,7 @@ msgstr "运行中的进程‘%1’已经超过30秒没有活动。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a3030bf8f16dc63c6b277564c68f78a3be5abe5f2907c51826dee7184ff793fd",
-# "contextual:306a6a25ca255ef9786b0ae3806466d312b2b327d2e4ca6cd9ca0379d38d9e1b"]]
+# "contextual:20e203c1cc8c9cffeb4e9f51d865845ac21f8d5de0f67390d31484bfd9798d02"]]
 #: src/widgets/CommandShortcuts.qml:67
 msgid "Save"
 msgstr "保存"
@@ -607,7 +607,7 @@ msgstr "保存"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["882e71b2549b330f73d54747b63b5a5b9593e731026062af95b60f3f06b82901",
-# "contextual:f49b96f929f56ab3fd678524daa76afdcbadc042892d0cb378865beebd9e782d"]]
+# "contextual:381a9d1927d5b12d7ee352edbdb6b0472e4a8d0a296f7bcdede09d3722b214c5"]]
 #: src/widgets/SettingsDialog.qml:170
 msgid "Save Session"
 msgstr "保存会话"
@@ -615,7 +615,7 @@ msgstr "保存会话"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["44ce7ae909bbb28bbbe3cbbba8d617b71217869d62741b4c104dc123a6ef603d",
-# "contextual:1270d7d0dcea9958c45bf9745dad762b6fdc6e18d839e7c58aeecf125653765c"]]
+# "contextual:df0175f3249a4ae76e6cf0ee12f40be4fa32893665b98b66d881d0b6cba4e8e9"]]
 #: src/main.qml:669 src/main.qml:772
 msgid "Search"
 msgstr "搜索"
@@ -623,7 +623,7 @@ msgstr "搜索"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["01aeaf3f0fdef73f26fd1fc51da3f57c88ce652e862350fd74cd45042f48ea75",
-# "contextual:ab6d0a1b7cb2c8aa9e8bb58dfaadaa7ffef16a3d3d4a2e6bda06df58390ab215"]]
+# "contextual:d87155c4e8ac688f93b7fa08970e7e8292e5c29cbf34fad77945c7ddf4ca9d6b"]]
 #: src/widgets/Terminal.qml:201
 msgid "Search Web"
 msgstr "搜索网页"
@@ -631,7 +631,7 @@ msgstr "搜索网页"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e8f856394a75f21f9c73be8a81e58794f037b66e2de85b1a3c442ddc2d55b918",
-# "contextual:bd1a5f652b0468cdaf23ebfb0146f7a33c238d1ee2febfbaac4d93615c2277ff"]]
+# "contextual:505c47785e6896e965d073c59ca16ab95500f3f875a52608e8631af4e9fbc56c"]]
 #: src/main.cpp:72
 msgid "Set the terminal working directory."
 msgstr "设置终端工作目录。"
@@ -639,42 +639,42 @@ msgstr "设置终端工作目录。"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["df3d58c7d84b85f2037cdd20ffca0f386668645ea53008c11b0c8887182b0356",
-# "contextual:9899c79033b1c4afb4c780798177814113d0bd815190c4aadfcd8025339516fc"]]
+# "contextual:a5c5a68040a9e2b196250ca99827e95adb88cd5adcd7fb438dd766111073e12d"]]
 #: src/main.qml:201 src/main.qml:701 src/widgets/TutorialDialog.qml:77
 msgid "Settings"
 msgstr "设置"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6ab335864461b29576c0b4e9a9f82c34b309b020bdcc58d4e916150889d5d1ea",
-# "contextual:d9d0c13e7c092c1a823e64a3c7786aad10167d8ce18a8bccf3291274eeadeeb4"]]
+# [["ee2638183d3ea8606532c78c172272a1bb4e38454b10b382c3968ad5832787cf",
+# "contextual:b0503e279426f1de44677d58dd6090af45c592b96a47675c128631000be89f2c"]]
 #: src/main.qml:193 src/main.qml:693 src/widgets/TutorialDialog.qml:26
 msgid "Shortcuts"
-msgstr "快捷方式"
+msgstr "快捷键"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["56e083457ef69ab7c1d520f1c4f2f7a43a5d759a0ca90a80ab30ca5af8ef8ec8",
-# "contextual:17a7fcaf8a668c82133aa160a009f4b1a8196882ed0f3ec1a0d75b3e2fa3618e"]]
+# [["6da98af36ba9c4cf4573c31373407f1530dabc9fb5c9929906d207058bc007be",
+# "contextual:ff28fad8286426cfa319aa50a9fafe28fbf43b856534b4f3b4e613100d59a7a5"]]
 #: src/widgets/SettingsDialog.qml:77
 msgid ""
 "Show a toast and send a system notification when a running task finishes."
-msgstr "当正在运行的任务完成时，显示提示并发送系统通知"
+msgstr "当正在运行的任务完成时，显示一个提示框并发送系统通知。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["0d7596a90b2e998900f1ea64777a082d44ca74c4e6f7506eee4c2fee6810ad30",
-# "contextual:057b30b444c2ba0d3304e1e9f2dcc7528785e4fa9d8e2efe391284332f6d8394"]]
+# [["f6e8a67565f51e92687b9b9cce458c59e6c961ef0cc978501938faaa7b966879",
+# "contextual:373850bea2339587c2b81a687f3a31812beba5830e38d889205c9f4d5464f94d"]]
 #: src/widgets/SettingsDialog.qml:96
 msgid ""
 "Show an alert when a running task has produced no output for more than 30 "
 "seconds."
-msgstr "当正在运行的任务超过30秒没有产生任何输出时，显示警告"
+msgstr "当正在运行的任务在30秒以上没有产生任何输出时，显示警报。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ab96a97c44ce1b7a1b02f47b325abe20955582337598bdc953bbbcb035b4936d",
-# "contextual:af0e4d8ee4a231fa51b59352a4a7e62ae7ef123cbd198bd970d279d404a608b5"]]
+# "contextual:75044ca1dc055ef9e766e95dd92611e71ce33c16417c06197b32baf477e9b459"]]
 #: src/main.qml:179
 msgid "Show tabs"
 msgstr "显示标签页"
@@ -682,7 +682,7 @@ msgstr "显示标签页"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f9ef695d7706e0798163caeebb6c846f0450cc17dc753f31ecadc8bad91ca714",
-# "contextual:52cb29348974e225447dcdb154d241b09cc98912bdecf70e2886c1d609598afa"]]
+# "contextual:16ce7d4062098b5655f69ae2bd9738debccc4f2f36a523b5fe96d9bcb306e57e"]]
 #: src/main.qml:880
 msgid "Signals"
 msgstr "信号"
@@ -690,7 +690,7 @@ msgstr "信号"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["30acabea7182da5ffd5f9fe80b584fd4d92fcf6e5449e18dd89593d435a54070",
-# "contextual:9e9667f07ac18165c0e306d38ec6be7eae9421d7dcf89ce6ba382a34750de73a"]]
+# "contextual:822878b73fc5eee155e8823a9ca734651fe6f40b6b90831391058fe253b17569"]]
 #: src/widgets/SettingsDialog.qml:95
 msgid "Silent Process"
 msgstr "静默进程"
@@ -698,7 +698,7 @@ msgstr "静默进程"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d7e72a7908f9ae8e7c083de19cb21d54ba9fde67bb2f51d5deeedd85707e50ee",
-# "contextual:ccaddf2dd78ba2a15ce4f8fdc52abdc1a9bc0c3154b8c8fb220730965ed8d693"]]
+# "contextual:1662cbdeb29b54e427b3ba12220fe65a34097ebc734ff7ff7cd4bdc7ad2ee68f"]]
 #: src/main.qml:228
 msgid "Split Down"
 msgstr "向下分割"
@@ -706,7 +706,7 @@ msgstr "向下分割"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e60140737999b971da82bc67e84dc9bf668a8207f57538d9ffa2b4dcea6dd27e",
-# "contextual:93616d987f97fe4d02c7fa5716bf71c14be8861bd2f38b0be792c445e379949c"]]
+# "contextual:af08ea2c3fb262424e45cc5bd042212f8fc5450c7f23be20b0d680c4864883be"]]
 #: src/widgets/TutorialDialog.qml:121
 msgid "Split Focused Pane"
 msgstr "分割焦点窗格"
@@ -714,7 +714,7 @@ msgstr "分割焦点窗格"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7c9ed6c199718d944eff40a620fafbd218ef18bb30e5a314136ca7001257b84d",
-# "contextual:97e6113250199521fc7918e51fc0c921d38ac2f270ca861357f74dae5c8f0f5a"]]
+# "contextual:7841184d6520578592b00270d732de8713b09e9dabe78c05e78e378f1db29a46"]]
 #: src/main.qml:220
 msgid "Split Right"
 msgstr "向右分割"
@@ -722,7 +722,7 @@ msgstr "向右分割"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["679d22fe67529c6f88692a996ea1a7e61ad01e0c0889a4667a2f13da02f491e7",
-# "contextual:76bce9777364b549f7b15010829b0cabc7b3ecc1e40024d23c5b63865b3b3773"]]
+# "contextual:5fad675439bb8c34d721f017e4bef4c3d055833e9e1a0972435e8ad8542e070a"]]
 #: src/widgets/CommandShortcuts.qml:108
 msgid "Start adding new command shortcuts"
 msgstr "开始添加新的命令快捷键"
@@ -730,7 +730,7 @@ msgstr "开始添加新的命令快捷键"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["115ccf9610656d3b5afd25f3160d9b5201266fc01eb30943e15838542b36521a",
-# "contextual:26bff23b70df7d15bfa11050a35dc0dc597baec7fd2a3c08ecec4a5b5af1826a"]]
+# "contextual:0af1b80fba4afe481dd62ed31d96d7e452c2e178c496be7e2bd7a513161ce6b6"]]
 #: src/main.cpp:40
 msgid "Station"
 msgstr "Station"
@@ -738,7 +738,7 @@ msgstr "Station"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["83e008eb7dc4eeff343c4b0e10e700ea0cadae6a3c90f7413b9b7b5927271660",
-# "contextual:399cdc11c90e4541f5a64396d419871b6bd72fe383cf49d51ec55cc26b3dbd35"]]
+# "contextual:329c85baa49ad0abb35ca515eb03c114bb6ec70c77bad198125d0e0c8091b858"]]
 #: src/widgets/TutorialDialog.qml:171 src/widgets/TutorialDialog.qml:189
 #: src/widgets/TutorialDialog.qml:208
 msgid "Swipe"
@@ -747,7 +747,7 @@ msgstr "滑动"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["a0e174a525126501a2b10c37703a04e1db7e817c4fa68a22e76579dea7151b09",
-# "contextual:d09ccd78c7c1c216294c9e54546efbfc38f9f7938fe87721690d8c362205fa26"]]
+# "contextual:a178bd9554a5aecc9589f4850d8fb45dab1b5e485af9822fb4f2f90d84814ad6"]]
 #: src/widgets/SettingsDialog.qml:133
 msgid "Tab Title"
 msgstr "标签页标题"
@@ -755,7 +755,7 @@ msgstr "标签页标题"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5253040db8643c857d0bd7823551422f0c2f91855d0d3656b4efd8b30b3edb95",
-# "contextual:6282d933f41ed74143c4f648869e50ed985917d602bda60e23ab89214ee65961"]]
+# "contextual:2e7e68049c1b0b0c568dc281c92b807509bfaf5fbd1623f32fac4846f9854474"]]
 #: src/widgets/SettingsDialog.qml:53 src/widgets/SettingsDialog.qml:197
 msgid "Tasks"
 msgstr "任务"
@@ -763,66 +763,66 @@ msgstr "任务"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e2a76ef1f12e147fe9f6914b57698fecf0b42a88ab1bd864cfbc205bf9bff739",
-# "contextual:2c2d70b8162a84d3e8fddc05df586a1021842bbe9498a0b558abbdd501f907b3"]]
+# "contextual:50ca4a36e0b66c9db8b404a84a5717b354e260715a9b9810f927b0270741abf4"]]
 #: src/widgets/SettingsDialog.qml:165 src/widgets/TutorialDialog.qml:96
 msgid "Terminal"
 msgstr "终端"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["bdf3eade24a006e2c000f04a55168dc50a581be92eeb037d2723bd00b1a71585",
-# "contextual:8ec9f9f5f06246a2ed503be0ca895c2ee7008888409d04809d727344be4c7451"]]
+# [["1aca5c8eb58d451a2915a84a900e25051d66a31bfb267516a55fb28984d0af49",
+# "contextual:adfdd05753bf7ce2f658112d6c1e1589aa872928761d2ed0ca969d48a2dc47eb"]]
 #: src/widgets/SettingsDialog.qml:121
 msgid "Translucency"
-msgstr "半透明效果"
+msgstr "半透明"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["77dc93d63f0a13fe50ff9fe5cc06b6e4cac8665b786de0aa6e24073361dbf149",
-# "contextual:af81733ddd776b7b924b758f1caa5033962695201f4b397bb16311e635804f4f"]]
+# [["0cb605ef31c07d3d606833301024fdaf5316633d50c6e671c374726809fcbfa3",
+# "contextual:5a462c18fbc29b7cbda217c02c997adf01c2b2f8ae75b567de38818fc53dcd16"]]
 #: src/widgets/SettingsDialog.qml:122
 msgid "Translucent background."
-msgstr "半透明背景"
+msgstr "半透明背景。"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["0590374edf662bdea37c265ae32ccb17b16ca3145726084e5f1d1bc73c38973f",
-# "contextual:8789b174e014e72eb24fd9286b4c8519b0c60d6e36580da123a936eb4eaa93f2"]]
+# [["8f64e6527945342a56a01d6a5d74d3d362726511e508944189f78e9fe1f0e3e7",
+# "contextual:059b1b4fde1f0dd4e091a569456592081c75164c7f4fd227e3f0f58271f3c145"]]
 #: src/widgets/TutorialDialog.qml:200
 msgid "Two Fingers Left and Right"
-msgstr "两指左右滑动"
+msgstr "左右两指"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["db5ba671d244ee8284613c31e1b8438429651df48ea566ff5158f1e58fb20114",
-# "contextual:570d0ac692037b738be813c6fd95e17a9075cd2ff41889832beff531ebcf6d54"]]
+# [["0ad9fc2dfddab37f7e15fafc3c0bfeed4db93432a45404a7f7ef6c0f0a050bb9",
+# "contextual:bf32f8b5b67609d344c67aed262e9b087f0b1827119537c22747140c73864c9e"]]
 #: src/widgets/TutorialDialog.qml:172 src/widgets/TutorialDialog.qml:209
 msgid "Up"
-msgstr "上"
+msgstr "向上"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e6b1391feba21e64412f01ee100c149f1456e524dc57374e53bfa609a2d206a0",
-# "contextual:9d39716e6be7f2c69a52cd1dd656018e9d2683eba8a5ace7386e344157f9195e"]]
+# [["8284260058ddb4d780c7b22d3fccb4a70d63d81b1ab9ea0e1081b994bf3900a3",
+# "contextual:4e830167bcc5db1ece369760bfe282732725f787d1c4fd179cd0a73c0ffc224c"]]
 #: src/widgets/TutorialDialog.qml:164
 msgid "Up and Down"
-msgstr "上下滑动"
+msgstr "上下"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["db8db0530432bd1596cd1ef21016dfc12392548a4b82019f1b1d7a315e0a55c0",
-# "contextual:87f6b12747826a9bc60e189675bfe663d28912f2c9015453bf232df174e099eb"]]
+# "contextual:a6786034ec0b4f986e933747dd539aeda06aec39caabe70418db02782c74102c"]]
 #: src/widgets/TerminalLayout.qml:61
 msgid "View"
 msgstr "查看"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["a880054b62857dc38a3d7e3d42e99a51886f9368f4c9cd2177b3f933934d99e1",
-# "contextual:cbef93eef12ca7f77901dc104aa4606171167c6f2fb14dcc38b680941f6ed1da"]]
+# [["9c9e257ab14b68edb43144a28270f56c8cded8aee2b4573554149e4a1e22e9b9",
+# "contextual:805db34e9d8c7fcb7be4bc292131377ebabef8eade5d3c9fe91245be9121d408"]]
 #: src/main.cpp:44
 msgid "© %1 Made by Nitrux | Built with MauiKit"
-msgstr "© %1 Nitrux制作 | 使用MauiKit构建"
+msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
 
 #, kde-format
 #~ msgid "Save as Command"

@@ -21,21 +21,21 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6539d2ea80baa42182e17d432d8869d15b0dd893f906ec22f977869756bbaa17",
-# "contextual:0bce7e84b25eb8911df4a1b55cba06884d432eae229226c82cbc10edd2e50758"],
-# ["73a7e754523bc79c536174d3a0734b2cc1bf15a7c77a0d21e798809f6c735e39",
-# "contextual:72a8aa07fe9ac86cac136e954db85ba8dba9dea9a6f48350b2182cb67e46892f"]]
+# "contextual:eafc60ef6b9d0abdb0249e8ddd5700d20d292674f566356b9464cd4da052057a"],
+# ["911a0e7d5310ee0eb3fc27c8a51da7c9bd3d69e5dfe8a3a3e18568a9e904bf3a",
+# "contextual:34af1c909fed7519a9d88cda3de6c6f1e59d2e3be98bd555c6d28e70118ba52b"]]
 #: src/main.qml:504
 msgid "%1 pane"
 msgid_plural "%1 panes"
-msgstr[0] "%1 panel"
+msgstr[0] "panel %1"
 msgstr[1] "%1 paneles"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6e7b2fea129d65ae4f6e77873684c48e0cd3dd79bd64092588deb876bfad79f8",
-# "contextual:f65c354cb489e51d9e350ba6e4462cbee8b3a81b8ca7480a24017956fee8f393"],
+# "contextual:198bc09a2aae5fb02d512cb355ed0ae9f468c3f91605824f42119aaa4a577669"],
 # ["feab9394754f3f806b4302aa189e3d839b195035e6c1ffb19394e8ec80803156",
-# "contextual:aa5a8456987198557657bd46a0d416f6e3ae23964b6045b787acfee9c374b447"]]
+# "contextual:48d45f645465091848ed7ea1c87d985641c29d32a0e3cc3cb526ea30aa6785f4"]]
 #: src/main.qml:492
 msgid "%1 terminal pane"
 msgid_plural "%1 terminal panes"
@@ -45,7 +45,7 @@ msgstr[1] "Paneles de terminal %1"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f92ca23c388730e3d56965cd3c14dbb36f7f7a417d947395e40982961fc27665",
-# "contextual:a881e5837c847409797043f3d474a5dea597a6de8d3dc0b66e1ae626de28ee9f"]]
+# "contextual:f99b9cf5a6d5eea3b2a0d08a4b4978d09c00eef60bb7ec2288f4678e42dc4b39"]]
 #: src/widgets/SettingsDialog.qml:248
 msgid "1,000 Lines"
 msgstr "1,000 líneas"
@@ -53,7 +53,7 @@ msgstr "1,000 líneas"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["1cbd39799ab7c4ba3535f633f3e62104a3eac12243231b65b25f0e1d6f1d2e8b",
-# "contextual:c5866dc723e180d0ee1677f93c9248ab6a1aa69c4c3c51ef068b92641e806676"]]
+# "contextual:0be4a792c93361cacb3aba9d1a830de4aef24d06e17ad215195df8993d1ed367"]]
 #: src/widgets/TutorialDialog.qml:207
 msgid "2 Fingers"
 msgstr "2 Dedos"
@@ -67,21 +67,21 @@ msgstr ""
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["26ff89f034fe8a10d2da777f82af4367b2a893826bad4724dec0fd4eb259f4d8",
-# "contextual:510053e7d90123d80f93d67de14bff5a00d86b2ca183f9aa81ab2802e7c26833"]]
+# [["df4924212c5e6e15f19e26e268f6575eccbdfd8d5fdd84e42d6b564928b578c5",
+# "contextual:a0423362ab05a28f42d7ae9cc4534691a76308d9946dbc86275322c5c1a744cc"]]
 #: src/main.qml:207 src/main.qml:707
 msgid "About"
-msgstr "Acerca de"
+msgstr "Acerca"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["bd1268ecfd7364a5625db3eda7980317cfb975fbe1a90cde26664ec0c95ff62b",
-# "contextual:6fd0c38c3f49be72eccb9de16bc0bed38d236c8322935a8bfe3b3a9ce10d7ac1"]]
+# [["00ca0fca79bcf21ff709c5c9bffa11d2a96a409033880e902a0b3f6449ad1a0b",
+# "contextual:94ad6a820db30127039dff7de2ab48dae6582621e4bde366423f4786d11bc509"]]
 #: src/widgets/SettingsDialog.qml:58
 msgid "Ask before closing a tab or split that still has a running task."
 msgstr ""
-"Preguntar antes de cerrar una pestaña o división que todavía tenga tareas en"
-" ejecución"
+"Pide permiso antes de cerrar una pestaña o dividir una ventana que todavía "
+"tenga tareas en ejecución."
 
 #: src/widgets/SettingsDialog.qml:141
 msgid "Auto"
@@ -97,18 +97,19 @@ msgstr "Cambiar el esquema de colores de la terminal."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["7c662866533c3ad0018aad1e72da040a7d27da06d8dc2145169341d2af170967",
-# "contextual:0d17799d275aa2cd3cccf6be9be44a62721fe0a926208b7a7f7d996d9027b6d7"]]
+# [["c79113b5e7d586486284e2975d98f5a69dda36fe17e5303e536f11980c97e461",
+# "contextual:30450c169edecd474cb9edee53aa8cf198364ddee86274ad6cf0d66a10dd3364"]]
 #: src/widgets/SettingsDialog.qml:242
 msgid ""
 "Choose whether to keep no scrollback, 1,000 lines, or an unlimited history."
 msgstr ""
-"Elegir entre no mantener historial, 1,000 líneas o un historial ilimitado"
+"Elige si deseas no mantener el historial de cambios, conservar 1,000 líneas "
+"o tener un historial ilimitado."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["aeccae342e4bd0a70ded84675569da91c5efb3894e35929cafd851cda763a6aa",
-# "contextual:63a2e45372bcb47314c0a4886ae3f27e7771094aa99a36bdffa4d4b2bebbb8b4"]]
+# "contextual:273d3792928fd5738f28ee8675638a0b479f298ecb435aa067bbd5a794c85e34"]]
 #: src/main.qml:993 src/main.qml:1000
 msgid "Close"
 msgstr "Cerrar"
@@ -116,18 +117,18 @@ msgstr "Cerrar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9d4098e131e516f7ac136040b53c36af6e2c9484e7dc4a5580a622b83b9ccb38",
-# "contextual:3d0c23199bd688bc58a1b3f77b7a76e1b78c37360e533f9f934472fec3698bf0"]]
+# "contextual:eea466ea1c5f804fd5ba2aeaa54161acac663daca2d727902958c596150e08c6"]]
 #: src/main.qml:238
 msgid "Close Pane"
 msgstr "Cerrar panel"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["cf6128fca0f16d8dd4d61a2f9586a9e85fa48e65bdeae932dac7cc56438029ab",
-# "contextual:45e9718bc332ee75f322b0d49d4deae9c4c3887ae03f1559ffe5c9b672bdddd3"]]
+# [["c3a04607f672d9b9f688d26410e8b2b23ee2a5ca685026bc69fee05080987865",
+# "contextual:46636c4d3c6b17347b83cfbe3dd72e455e6c05e144797c11b7913df6a5df801a"]]
 #: src/widgets/TutorialDialog.qml:59
 msgid "Close Tab"
-msgstr "Cerrar Pestaña"
+msgstr "Cerrar pestaña"
 
 #: src/widgets/SettingsDialog.qml:184
 msgid "Color Scheme"
@@ -136,7 +137,7 @@ msgstr "Esquema de colores"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["143e52685e82bc8ca4eba61c639056149c049cb9b961d29241c1499c93816b9b",
-# "contextual:621a13347dee6c25fec5eff05ba7b576d57a114aac1f9638b4c4f783f784ebd2"]]
+# "contextual:ca7a44b52568b0a4e837882d7c16e7a61bfb4f339370b385bb22d0b4f1c05bf3"]]
 #: src/widgets/CommandShortcuts.qml:57
 msgid "Command"
 msgstr "Comando"
@@ -144,7 +145,7 @@ msgstr "Comando"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6b55f85f325668ef521dd17c1447865c4a40b33a8c077a192124f7ee29f62168",
-# "contextual:b8fec531cf5ab0652b0f0745899e62a67884ad3729cc079b95e21a091d93dadd"]]
+# "contextual:e59861f0c74a79e3e1adcd5d4a13f9aec2641e2ab136562fc43e2b3df91f9f6c"]]
 #: src/widgets/TerminalLayout.qml:89
 msgid "Command '%1' has finished in tab: %2"
 msgstr "El comando '%1' se ha completado en la pestaña %2."
@@ -164,7 +165,7 @@ msgstr "Modificadores tecla Ctrl"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["38ba62181ce544cd744c0dc11ac38140df75649f877cf1096fcc14991c7f9ed3",
-# "contextual:3861dde14adcd59d31d348b8795aa4a9a75b95a9055b9f720bd7033a5794186d"]]
+# "contextual:8086f6cd64253798e8c712a7a787cec0659ed82e4128dc536e0ae0824c7d7450"]]
 #: src/main.cpp:46 src/main.cpp:47
 msgid "Developer"
 msgstr "Desarrollador"
@@ -184,7 +185,7 @@ msgstr "¿Quiere restaurar la sesión previa al inicio?"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b5112afc67b898a1c3a0552b16cf9a8b9b93af4070675d4da889470f2fec3615",
-# "contextual:a3b1f22d2c11cd80dd2ecf9bdac63f917564402edd88a5b416d687a113c6d3f3"]]
+# "contextual:4d811172c656fb3a74ab649378a20cd3ccbc8f574f593f7889befea6a3d919fe"]]
 #: src/widgets/TutorialDialog.qml:173 src/widgets/TutorialDialog.qml:210
 msgid "Down"
 msgstr "Abajo"
@@ -192,7 +193,7 @@ msgstr "Abajo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["2eba946b2e1ee4b62a8d1047f9af2977662e3cccf11606ad62b9a868dc17e0a4",
-# "contextual:44af47ed562a2fd4045012555d5674fcbf9b42b4eb480d8b8f8cfdf0afb6e6f0"]]
+# "contextual:5ebf8568b9d98f61bce249aeb15a7bf22b44abffac9ed4ba74caff3d77b7bbee"]]
 #: src/widgets/CommandShortcuts.qml:89
 msgid "Edit"
 msgstr "Editar"
@@ -208,7 +209,7 @@ msgstr "Editar un atajo de teclado"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ec64dc30a483cdcfaf24992c5aaec20a4ae391af91ada725f886fc3270b669ac",
-# "contextual:c13041004ebf7dfd01d92961c58661cf41c96d2ea7877df5d73fc7e8da73fd43"]]
+# "contextual:600d850a1b0da918f1ef86bd6274bb472b1c0203fde039be56bf2c9bfc2b33e1"]]
 #: src/widgets/Terminal.qml:191
 msgid "Email"
 msgstr "Correo electrónico"
@@ -224,7 +225,7 @@ msgstr "Filtrar/Añadir"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5f55edf9008960128df99fce2812a6b1e54e099351ed83fa544b7fb7b4c1a1c5",
-# "contextual:83fc2af4e5cc3bf4efdc33419ad02b725f07150f7c63fd65decd54cea9ca80d3"]]
+# "contextual:cd17eb6fbd120ece258c2125c6abf6fb40d06a71daf0b04f0d312e783b993335"]]
 #: src/widgets/TutorialDialog.qml:103
 msgid "Find"
 msgstr "Buscar"
@@ -236,7 +237,7 @@ msgstr "Tarea terminada"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["382897b636f37cbb8da2f349b1348d026d4fb023a4eee28e4bc229251e4d4fbe",
-# "contextual:08abd2d1e39319569537e6eb0771c6e69756a1b1d6f2724abae4971827176db7"]]
+# "contextual:c7712387939a866bbb50cfbd74799afdaf2b107e0865f56987b469ce52e1040b"]]
 #: src/widgets/SettingsDialog.qml:18 src/widgets/SettingsDialog.qml:216
 msgid "Font"
 msgstr "Fuente"
@@ -252,7 +253,7 @@ msgstr "Teclas de función"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["c910d474dcd724bff83ddedeb06bf1eceaf9fb3af7c76bb282be057f36e6dffa",
-# "contextual:7fe7a7a706f76b039f4eb5b835f732923aa7579f3dbe041a3179095c59fa4950"]]
+# "contextual:16fea6290cd2614cd80b5b8a5029f4a46a869ba11540b45ca54e0c706369037a"]]
 #: src/widgets/TutorialDialog.qml:34
 msgid "General"
 msgstr "General"
@@ -263,19 +264,19 @@ msgstr "Tamaño del histórico"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["36a786ad9c9224caae70dd44b2bc813363725434baba5f92c5f304e064876fa2",
-# "contextual:db6763592b4649d073e8502642258df10314f303052ef4aaea923b0028970f3d"]]
+# [["ac48a7d5cca7b2c7b7633bacfdf34aab567c3a390665981b4b76b6c0c87a8098",
+# "contextual:b26ea7f7a9d1f7173d5e587a413d6f23b592e8e40a10a956aaf27ac9b2f703d2"]]
 #: src/widgets/CommandShortcuts.qml:63
 msgid "Include any arguments to pass to the shell."
-msgstr "Incluir cualquier argumento para pasar al shell"
+msgstr "Incluya cualquier argumento que desee pasarle a la shell."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["bb1dcbb24f2c1e91e6983bbc68a2a2c8758bd4869df146d3b3a2b8ecb81f6042",
-# "contextual:8eac43d1531032c04f820351ded44a4511f972c8aba24dd906ee33370bedce17"]]
+# [["15755c11b8a649cdd0460f88feed97ad57cb276ce7acbc94b8ca5c5e9c36cdd0",
+# "contextual:5ec562212ba4f101e6583462fd0c3d92098ff660b54e364edecb257d9af113ef"]]
 #: src/widgets/SettingsDialog.qml:249
 msgid "Infinite"
-msgstr "Ilimitado"
+msgstr "Infinito"
 
 #: src/widgets/SettingsDialog.qml:117
 msgid "Interface"
@@ -292,7 +293,7 @@ msgstr "Finalizar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["4c3c1258fbbf7a2dd35db14e1679ecda826372f35065cf02cc17b71b208af46a",
-# "contextual:03421401c8e0298d5b6bb9eeb23cf7e91657448cc13ed1a9f358ceb876165202"]]
+# "contextual:5af14bdd84e97d8a33a51200c8bd48ed3a74dfe642966410651adebcb37f1130"]]
 #: src/widgets/TutorialDialog.qml:190
 msgid "Left"
 msgstr "Izquierda"
@@ -300,7 +301,7 @@ msgstr "Izquierda"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["b5d854806aa433923c3b5dfcef590b7a9b32f9d25d7d270c020e1f3e26fc96aa",
-# "contextual:65feb11ac51a0521537bce06f008e20e4d343e3d3b237c3900469fbf64c5d075"]]
+# "contextual:0002ace3c7cc2f78b6fe8c9364c0104993a6a129c36e0aed8c7d3b8c5c6a0af9"]]
 #: src/widgets/TutorialDialog.qml:182
 msgid "Left and Right"
 msgstr "Izquierda y Derecha"
@@ -316,7 +317,7 @@ msgstr "Más señales"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ffdeb323c3a214654cd09ffa8f33f06724f471f6f2017e522b472a7d742ef7f7",
-# "contextual:f28314ef77d40c7b2b251084681da8b90b32b4270f70fa4c65bafa6faa74ba86"]]
+# "contextual:adff1e427ed63e191512b30c10bf1e5ee9e8a2150425f7d435edfb58038a9011"]]
 #: src/main.qml:558
 msgid "Move Left"
 msgstr "Mover hacia la izquierda"
@@ -324,7 +325,7 @@ msgstr "Mover hacia la izquierda"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["8fa8aa83ec31322eaf9f5fc6e938313f66abe621ca2ed5cccd233a87d838ead2",
-# "contextual:faec627fe9064760a4e0f373ef814c6c89cc30ff9955ff92ec05493dd4114000"]]
+# "contextual:62ecd3f604559d1dc89f652a798de0da685e3094b2b88f5d5285c37e34996d2a"]]
 #: src/main.qml:571
 msgid "Move Right"
 msgstr "Mover hacia la derecha"
@@ -344,7 +345,7 @@ msgstr "Nueva pestaña"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["7b82d0d7ccce10af524869a5a4a19b91d80c052d1d32d1166e098e3f969460e8",
-# "contextual:cdc06c5ef3ddd9a2b25ee76773fb0b9fe3c54f8bc2cdc89a31db948c5bb34312"]]
+# "contextual:9bb92795ba75a57bb0a658daf4450c017a90fe6ae2b7e6fb0b99bb740fdc36a8"]]
 #: src/widgets/TutorialDialog.qml:139
 msgid "Next Split"
 msgstr "Siguiente Partición"
@@ -355,16 +356,17 @@ msgstr "Ninguna orden"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["8bb94b6d80591fe15e833c8684c282a9484620db0127c9bd31363c52a17c23e8",
-# "contextual:c65e0cf73d6a1869b2bd9323386e253703c958bf26d9d3ea7f14556282f3053f"]]
+# [["56907465655c223df461f8b151d3f3d0e3edab89e3b04ca849771869d97f8aad",
+# "contextual:68dd6ea35112ebbf0db87c58ee91e65be0b47a4b12dd42580e7423d7a3cfb7b0"]]
 #: src/widgets/SettingsDialog.qml:198
 msgid "Notifications and safeguards for running processes."
-msgstr "Notificaciones y protecciones para procesos en ejecución"
+msgstr ""
+"Notificaciones y medidas de protección para los procesos en ejecución."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e252efe6974743f63e8e27f312630e1a66d9d794272a90c6f50a7bdbfb45a92d",
-# "contextual:c71077ab354cfed134d7ab3639a006ea29deb78de6e9cd01be9b5e1a58fda100"]]
+# "contextual:f59a00e9f0dcaa97e596c07799ec156cff7209c313462c5fa2a7fae6a63025d5"]]
 #: src/widgets/SettingsDialog.qml:247
 msgid "Off"
 msgstr "Desactivado"
@@ -375,27 +377,28 @@ msgstr "Abrir ubicación actual"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["381b41e9dbbee5a7affccb40517c3dbc26161251025f16e6736fe3972855d276",
-# "contextual:f7a7249b7f33380c500ecff9e7c8f9c1dd12504a80a6847c40299e7558afe0c5"]]
+# [["cddbec585cde2a71a55dc2f573953c4fb9bbabcd7613f4bad1836a97cd6b7432",
+# "contextual:61bebbb79b2ea0b94d8c717467dd78a29f8418ac358d1dcbb248bc724ec40e94"]]
 #: src/main.qml:816
 msgid "Open a new tab or split view to start exectuing commands."
-msgstr "Abrir una nueva pestaña o dividir la vista para ejecutar comandos"
+msgstr ""
+"Abra una nueva pestaña o vista dividida para comenzar a ejecutar comandos."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["553c525cde70f2da8bcaf9ca8d38c0a7e119abca35fe5c6b32bf32df91c4a16b",
-# "contextual:8ca2153b3ffad74d0c5b4b51e4592cbe1386af0dcebb0f83ad47346e3995b6ee"]]
+# [["d961ae9dc28a1343f40df487e89416b5ca8aebb6b716f9c368c617e447674a84",
+# "contextual:4436f9836eac1206467470a3c37a8e269ec18713227b241556ea3638f461e9f6"]]
 #: src/main.qml:620 src/main.qml:761
 msgid "Pane Actions"
-msgstr "Acciones de panel"
+msgstr "Acciones de Panel"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["67bc0fa9fb98e1b8ca4fc50f18f8566e77cae0cef85bd358783c10a608dca040",
-# "contextual:dd5141fdca9b0f9acf83a141fb4f63b3cde2b48b3e3d9edf5f5e18aa99224c12"]]
+# [["f24fe93911245ba87bdef3e5fe5c38fc54aceb484f49419e3dd082f3e690d192",
+# "contextual:44201a4f7eb8041544ebc9c49eb87b6f0a87c2f472c0d087a695ab2153cac667"]]
 #: src/main.cpp:69
 msgid "Pass an argument to the command."
-msgstr "Pasar un argumento a la comando"
+msgstr "Pasa un argumento a la comando."
 
 #: src/helpers/keyshelper.cpp:214
 msgid "Pause"
@@ -416,7 +419,7 @@ msgstr "Proceso finalizado"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["9ad8e9543b2cd8d7a7799bf609b2251ad3fb8eb2351b8dce30bb5c2ab17fc351",
-# "contextual:bbb5daf2d1e73c7dc7bdc052c7db912e0af6b3f851af006fdca403f5980eb95f"]]
+# "contextual:d157c436b1e7b30dee68e39a998a1e34398455cacb101314ee18f69fbebb0872"]]
 #: src/widgets/SettingsDialog.qml:57
 msgid "Protect Running Tasks"
 msgstr "Proteger tareas en ejecución"
@@ -428,7 +431,7 @@ msgstr "Eliminar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["eda02893d340c1be7e6b6aa35fcfe75ad4a5cf3819d0e225093ddfec07e99a25",
-# "contextual:07d0011f1c563b85bf2d7b26de4c46447da9b604dbbaee38ef446a2fac6a1fac"]]
+# "contextual:e023e31502fee2d40b1045e5fe2d639e3ec143d417e6177ef5581672123d4964"]]
 #: src/main.qml:1043
 msgid "Restore"
 msgstr "Restaurar"
@@ -436,7 +439,7 @@ msgstr "Restaurar"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d81462282e500ffe8f2eab9dc8a52dc992f79f7a8a86969cf940ebab421dd57c",
-# "contextual:9f89ab8bf44be24b2e98b8a581ebc01fe876e97a591fb8ea832e95f84e0022f5"]]
+# "contextual:0459494c178ee20e99bd5fd53de29d66083e529fa56ae47259a7f87be57f6024"]]
 #: src/main.qml:1042
 msgid "Restore Session"
 msgstr "Restaurar sesión"
@@ -448,7 +451,7 @@ msgstr "Restaurar sesión previa al inicio."
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["81964b768399454831b61904252620207eaccdc83c16dc5148984c324fd17968",
-# "contextual:b22ca050a91c118a7c904ccd732f24733c20362c46fc795aaf4bc8acbdc8623f"]]
+# "contextual:686343813d772aa0400485bd790b260c3a987bb6fd944913c100fcc33c9ee581"]]
 #: src/widgets/TutorialDialog.qml:191
 msgid "Right"
 msgstr "Derecha"
@@ -456,18 +459,18 @@ msgstr "Derecha"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["6572e72ee13f05a79ab8c194bbdee0b1bf34e41925fece69008fc973268b28e0",
-# "contextual:508ab3aa4bac4cb48fc0d50b225da4f558b711a62d9cdb21ec7c4fa5f99b7f2f"]]
+# "contextual:a512aa808db655f09cc4ca6185b08e9bdfcb408d62d6995e3fa993af4cfe3048"]]
 #: src/main.qml:815
 msgid "Run a Command"
 msgstr "Ejecutar una comando"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["afd903f4a9da58254737352ccf03458288828b471156d8885445186e32d040eb",
-# "contextual:106f5df3e7621313d046d65f36029439d4b230a7957dd07e3c512cf0ba1f2547"]]
+# [["4f55a5a93006879324f3b3321d958ea43524b52d56e5bb684a5cae4a301f26af",
+# "contextual:9c23ab3828adcd7e6a63c8683d3faf135a2ae24333918b75dc7df2db665bf2b7"]]
 #: src/main.cpp:66
 msgid "Run a command in a new terminal tab."
-msgstr "Ejecutar una comando en una nueva pestaña de terminal"
+msgstr "Ejecuta una comando en una nueva pestaña de terminal."
 
 #: src/widgets/TerminalLayout.qml:98
 msgid "Running process '%1' has been inactive for more than 30 seconds."
@@ -477,7 +480,7 @@ msgstr ""
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["13e51a210f45ed1b09bd6dfc2f64b834b06ed81424464750ca47a9eceb7da7ea",
-# "contextual:2c73c368580990f49719ff6d7e2a67fd1e06558aec4866646d5054c8cb14903b"]]
+# "contextual:ab6b32bc5270a70abe64115dc400472f37641471b6f6d6fb78d4a64883ab6e78"]]
 #: src/widgets/CommandShortcuts.qml:67
 msgid "Save"
 msgstr "Guardar"
@@ -489,7 +492,7 @@ msgstr "Guardar sesión"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["5f55edf9008960128df99fce2812a6b1e54e099351ed83fa544b7fb7b4c1a1c5",
-# "contextual:f9c2b3a4d4e146b6e1da11c2dab3ed28381bdb4a5ab6cb4a37dd844dbd0ba2d0"]]
+# "contextual:855ef3a43f236f4810decf322e507115c7a4f70bc7b61f11402183ea8f1b0b20"]]
 #: src/main.qml:669 src/main.qml:772
 msgid "Search"
 msgstr "Buscar"
@@ -500,11 +503,11 @@ msgstr "Buscar web"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["6f3838da7a61b482d97147f7cd9abcc4f1ea452335b05c61af08413f905feb15",
-# "contextual:2599feaeb7be031c357db8ba92a7cfab6459534236ad351a6a1ffb6fa0c2657d"]]
+# [["eec3544c5553f7f0f608736575c93e61b984e2d61380ad379b03be4dd9361570",
+# "contextual:4f908d73067763e72625f13836dbe0fb662c9e2c153407de1c74110a0b5c0c5b"]]
 #: src/main.cpp:72
 msgid "Set the terminal working directory."
-msgstr "Establecer la directoria de trabajo del terminal"
+msgstr "Establecer la directorio de trabajo del terminal."
 
 #: src/main.qml:201 src/main.qml:701 src/widgets/TutorialDialog.qml:77
 msgid "Settings"
@@ -513,38 +516,38 @@ msgstr "Preferencias"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ca3cecf1334a1af8ba9771b344e633206961c0d8b83bc6c0cca837ee9483b84a",
-# "contextual:eca41dd9594d0d22900e6f23b73e21037c8b50c12dfe6b7cdcc2ff1c3dc54cb6"]]
+# "contextual:f52ac02658c31098b718040f3882c4f1d449adb5445dbec2a9d62f0a89530f46"]]
 #: src/main.qml:193 src/main.qml:693 src/widgets/TutorialDialog.qml:26
 msgid "Shortcuts"
 msgstr "Atajos"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["edb3088b48706ff59ba43d06b6cd4f40a24c219128e2918d02be10eed3c13e8b",
-# "contextual:49508ae08b6c656ba3e49ad2c4939afc233547bd2506308d2b2ed91d39b7a4b2"]]
+# [["18219df022480963d137de7ef93bd58a2da299eaa678353f2039e2dae1599c8a",
+# "contextual:edb0562f9dc791435ec81f8c5479ecdd4e2a08849d545f09e9397ac86dc51258"]]
 #: src/widgets/SettingsDialog.qml:77
 msgid ""
 "Show a toast and send a system notification when a running task finishes."
 msgstr ""
-"Mostrar una notificación y enviar una alerta del sistema cuando una tarea en"
-" ejecución finalice."
+"Mostrar una notificación y enviar una alerta del sistema cuando se complete "
+"una tarea en ejecución."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["1c6ec553e242f3e13846edbc4cae43cbf57d59b6e8b5d350ed448a40b0fe0e1a",
-# "contextual:c066cb57c63edaa419d811f1b994d6236853d38000b784a20fe782c826a7c916"]]
+# [["2f7d7d0addc14df0d0c5c7fdd9131c0d15a2c6a8da699085c61de8b53311aa40",
+# "contextual:f72f28b9b7cd5e9de31107ca52561c36f238c59bd794d1dbd5e1b02c66962137"]]
 #: src/widgets/SettingsDialog.qml:96
 msgid ""
 "Show an alert when a running task has produced no output for more than 30 "
 "seconds."
 msgstr ""
-"Mostrar una alerta cuando una tarea en ejecución no genere salida durante "
-"más de 30 segundos."
+"Mostrar una alerta cuando una tarea en ejecución no haya producido ningún "
+"resultado durante más de 30 segundos."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["72a3969a6ee536284f119e6e3205f03fab1c2656e4e758916ca7f04d391a2e33",
-# "contextual:8049eafbed498977e4e2cfd0aa7a6ba3e30e9d28d4a13dd315a7bb40f1be222b"]]
+# "contextual:0631616364557e917b118ada7b4605f03a96647ecfe4235c5159186e4b98d94d"]]
 #: src/main.qml:179
 msgid "Show tabs"
 msgstr "Mostrar pestañas"
@@ -556,7 +559,7 @@ msgstr "Señales"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["586db5d202b3a10838aa7b6b65764f8e096d0c0b7dc4351106b69989bf780452",
-# "contextual:d4dbede1c2a91f4993b67658dcba6de5f12804c110918c2d7a0adeafeeb769cb"]]
+# "contextual:716745a119d78721a9fa0a2481e3d6277c73b64da46ce03f1b050578560fde09"]]
 #: src/widgets/SettingsDialog.qml:95
 msgid "Silent Process"
 msgstr "Proceso silencioso"
@@ -564,7 +567,7 @@ msgstr "Proceso silencioso"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["d347e88a1d75a033d70064ef198c4615ca81588ddb7c9672a38e5551124d2543",
-# "contextual:d883b2cfa6bc9c9c400b1317a8083b2e6d488ef3f9587f4aaecf98f763073418"]]
+# "contextual:39ccd1bceb026f27ed8aeba3e707aed878661dac19501fe8963b598dd9738ab1"]]
 #: src/main.qml:228
 msgid "Split Down"
 msgstr "Dividir hacia abajo"
@@ -572,18 +575,18 @@ msgstr "Dividir hacia abajo"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["36938fffb8de6fc1cfa3ab1837f314db91db69e3a68a1cce37423d5b158065c2",
-# "contextual:25db50b2284c138de5391b0169ca6779203967b3519f3b28ac3338d733a2b5a5"]]
+# "contextual:39bdc11dad3fef5cc22bd44225adabfd40df6f273557344f1ed5dd67330cdb0c"]]
 #: src/widgets/TutorialDialog.qml:121
 msgid "Split Focused Pane"
 msgstr "Dividir la ventana enfocada"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["f1584a98fce92f1379ded5fb46421bb90e6a82f0424c8872b5a759002d9cde2b",
-# "contextual:6ac9dc97ba81c6647b9200f77435ca57d5401dc77f08a62f1ce4558e7a3fb27d"]]
+# [["2237b94c7c8c713f697fe60a0d8f193976ff02d4a861eab69deb7010a78dd9f1",
+# "contextual:e75ca1dcb52172fcedb565237e9ee5265ddc79446be10ffc51d1212ac2c6413c"]]
 #: src/main.qml:220
 msgid "Split Right"
-msgstr "Dividir hacia la derecha"
+msgstr "Dividir a la derecha"
 
 #: src/widgets/CommandShortcuts.qml:108
 msgid "Start adding new command shortcuts"
@@ -596,7 +599,7 @@ msgstr "Station"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["f63f4efb7de97e75476bf04430aa654ba245a5cf5166a1212522dc4c419c306c",
-# "contextual:ef559e798f2e65fcd4754827812d0c4ff09e4e22e3babd63a025e0c2a26456fd"]]
+# "contextual:ffee4f1ffc26f60f4ece4a60e7abb1174d512215d5d49dd5f6a04e9831e12900"]]
 #: src/widgets/TutorialDialog.qml:171 src/widgets/TutorialDialog.qml:189
 #: src/widgets/TutorialDialog.qml:208
 msgid "Swipe"
@@ -609,7 +612,7 @@ msgstr "Título de pestaña"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["ab434464d1900142e553ba01f55ca2fbcbcb0113e10cd0986be12e9efecaabc1",
-# "contextual:79939104662794273e70ade840ae80b869b660c70bb05e5e023ce7396a9c7760"]]
+# "contextual:9f28888a671d436f544289bf3e41a15ba1a819e6ead9035aef0b55c10899ff0a"]]
 #: src/widgets/SettingsDialog.qml:53 src/widgets/SettingsDialog.qml:197
 msgid "Tasks"
 msgstr "Tareas"
@@ -617,7 +620,7 @@ msgstr "Tareas"
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["e0926fdac700b09497b5f0218ea3dd54fa13c0bdeaee6caa7b85e50b852aa05f",
-# "contextual:bbb7aea09230bdbec7fdee9671b1f4a59d14a7d1c2e622a09676c6f4d581a5e7"]]
+# "contextual:c4e1cc3a221adcdb6e7efc565a1d7b8b7b1b3d43014bcedb08fe8d26193a76ef"]]
 #: src/widgets/SettingsDialog.qml:165 src/widgets/TutorialDialog.qml:96
 msgid "Terminal"
 msgstr "Terminal"
@@ -632,27 +635,27 @@ msgstr "Fondo traslucido."
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["9bd2561668bae4b0c6cb361e9cbb8594338025aef4332fb782941e3770275acc",
-# "contextual:988a103132816ef5ab0ad5d1a5190601e36445bb04eaa7ded3252e757fff90d5"]]
+# [["01ff0e9bfd2d93f81d0b34074c87734cbd7a15a8828b2977ae88d50dddb4a99e",
+# "contextual:550ad11ba1fb28c15e78f872d79688c59aa7337bbd16827bb24192664efb4cb0"]]
 #: src/widgets/TutorialDialog.qml:200
 msgid "Two Fingers Left and Right"
-msgstr "Dos dedos, izquierda y derecha"
+msgstr "Dos dedos hacia la izquierda y hacia la derecha"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
 # [["60099afac8e37df342fc6f2e4bd6ab2b9b8df718d7dbe5190d1a445a0668118c",
-# "contextual:e7511c39dc6d1307e327c6f0720a74bf478d5ee05ae41bfe0206623819ce106c"]]
+# "contextual:fbe1f5288d1f7a78d2c8774965942176b9a6242475945c6e2f2df6c89fb8e541"]]
 #: src/widgets/TutorialDialog.qml:172 src/widgets/TutorialDialog.qml:209
 msgid "Up"
 msgstr "Arriba"
 
 # Machine translated by TolkTolk.
 # TolkTolk records:
-# [["e6ed9f3ef16e348d5cb9b4de4807bfe4414798fae007355ae98a14e3ad370183",
-# "contextual:329d75dd574556f4ebb3047e85f4989137a7f83bd89fa5eed36cf5ef8424ec6d"]]
+# [["78925b0b865fc8c1510e314407c2444f4ecfa04e89576d2846fc9bcc662ebddc",
+# "contextual:a7fd56deb5fc6d179b8d571c3ae600129f19dd524847450712271db48093a0b0"]]
 #: src/widgets/TutorialDialog.qml:164
 msgid "Up and Down"
-msgstr "Arriba y abajo"
+msgstr "Arriba y Abajo"
 
 #: src/widgets/TerminalLayout.qml:61
 msgid "View"
