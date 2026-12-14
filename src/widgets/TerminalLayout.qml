@@ -200,6 +200,9 @@ Item
         const branch = branchComponent.createObject(control, {parent: slot.host, orientation: direction})
         attach(slot, branch)
         attach(branch.first, pane)
+        // SplitView defers layout until polish. Size the host before the
+        // terminal starts its shell in Component.onCompleted.
+        branch.ensurePolished()
         return addPane(branch.second, directory)
     }
 
