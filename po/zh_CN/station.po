@@ -827,3 +827,15 @@ msgstr "© %1 由 Nitrux 开发 | 使用 MauiKit 构建"
 #, kde-format
 #~ msgid "Save as Command"
 #~ msgstr "另存为命令"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Terminal Shader"
+msgstr "终端着色器"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Add visual effects, such as animated cursor trails."
+msgstr "添加视觉效果，例如动态光标拖尾。"
+
+#: src/helpers/station.cpp
+msgid "None"
+msgstr "无"

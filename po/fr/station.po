@@ -869,3 +869,15 @@ msgstr "© %1 Créé par Nitrux | Construit avec MauiKit"
 
 #~ msgid "Background opacity"
 #~ msgstr "Opacité de l'arrière-plan"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Terminal Shader"
+msgstr "Shader du terminal"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Add visual effects, such as animated cursor trails."
+msgstr "Ajouter des effets visuels, comme des traînées animées du curseur."
+
+#: src/helpers/station.cpp
+msgid "None"
+msgstr "Aucun"

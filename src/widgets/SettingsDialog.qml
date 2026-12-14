@@ -4,10 +4,13 @@ import QtQuick.Layouts
 
 import org.mauikit.controls as Maui
 import org.mauikit.terminal as Term
+import org.maui.station as Station
 
 Maui.SettingsDialog
 {
     id: control
+
+    onOpened: Station.Station.refreshShaders()
 
     Component
     {
@@ -221,6 +224,35 @@ Maui.SettingsDialog
                 checkable: true
                 icon.name: "go-next"
                 onToggled: control.addPage(_fontPageComponent)
+            }
+        }
+
+        Maui.FlexSectionItem
+        {
+            label1.text: i18n("Terminal Shader")
+            label2.text: root.currentTerminal && root.currentTerminal.customShaderError.length > 0
+                         ? root.currentTerminal.customShaderError
+                         : i18n("Add visual effects, such as animated cursor trails.")
+
+            ComboBox
+            {
+                model:
+                {
+                    const shaders = Station.Station.shaders
+                    const labels = []
+                    for (let i = 0; i < shaders.length; ++i)
+                        labels.push(shaders[i].name)
+                    return labels
+                }
+                currentIndex:
+                {
+                    const shaders = Station.Station.shaders
+                    for (let i = 0; i < shaders.length; ++i)
+                        if (shaders[i].fileName === settings.shaderFile)
+                            return i
+                    return 0
+                }
+                onActivated: (index) => settings.shaderFile = Station.Station.shaders[index].fileName
             }
         }
 

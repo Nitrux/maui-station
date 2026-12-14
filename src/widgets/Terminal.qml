@@ -131,6 +131,7 @@ Pane
     Term.Terminal
     {
         id: _terminal
+        customShader: root.terminalShader
         property bool searchActive: false
 
         function toggleSearchBar()

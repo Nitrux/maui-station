@@ -850,3 +850,15 @@ msgstr "© %1 Hecho por Nitrux | Construido con MauiKit"
 #, kde-format
 #~ msgid "Add"
 #~ msgstr "Añadir"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Terminal Shader"
+msgstr "Sombreador del terminal"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Add visual effects, such as animated cursor trails."
+msgstr "Añadir efectos visuales, como estelas animadas del cursor."
+
+#: src/helpers/station.cpp
+msgid "None"
+msgstr "Ninguno"

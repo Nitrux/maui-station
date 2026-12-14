@@ -850,3 +850,15 @@ msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
 
 #~ msgid "Size"
 #~ msgstr "Dimensione"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Terminal Shader"
+msgstr "Shader del terminale"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Add visual effects, such as animated cursor trails."
+msgstr "Aggiungi effetti visivi, come scie animate del cursore."
+
+#: src/helpers/station.cpp
+msgid "None"
+msgstr "Nessuno"

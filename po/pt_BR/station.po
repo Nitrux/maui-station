@@ -823,3 +823,15 @@ msgstr "© %1 Criado pela Nitrux | Construído com o MauiKit"
 
 #~ msgid "Check"
 #~ msgstr "Verificar"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Terminal Shader"
+msgstr "Shader do terminal"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Add visual effects, such as animated cursor trails."
+msgstr "Adicione efeitos visuais, como rastros animados do cursor."
+
+#: src/helpers/station.cpp
+msgid "None"
+msgstr "Nenhum"

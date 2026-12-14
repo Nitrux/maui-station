@@ -188,7 +188,7 @@ Item
 
     function addPane(slot, directory)
     {
-        const pane = _terminalComponent.createObject(control, {path: directory})
+        const pane = _terminalComponent.createObject(control, {parent: slot.host, path: directory})
         attach(slot, pane)
         panes = panes.concat([pane])
         return pane
@@ -197,7 +197,7 @@ Item
     function divide(pane, direction, directory)
     {
         const slot = pane.parent.slot
-        const branch = branchComponent.createObject(control, {orientation: direction})
+        const branch = branchComponent.createObject(control, {parent: slot.host, orientation: direction})
         attach(slot, branch)
         attach(branch.first, pane)
         return addPane(branch.second, directory)

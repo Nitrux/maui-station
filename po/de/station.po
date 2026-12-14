@@ -824,3 +824,15 @@ msgstr "© %1 entwickelt von Nitrux | Erstellt mit MauiKit"
 
 #~ msgid "Size"
 #~ msgstr "Größe"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Terminal Shader"
+msgstr "Terminal-Shader"
+
+#: src/widgets/SettingsDialog.qml
+msgid "Add visual effects, such as animated cursor trails."
+msgstr "Visuelle Effekte wie animierte Cursorspuren hinzufügen."
+
+#: src/helpers/station.cpp
+msgid "None"
+msgstr "Keiner"

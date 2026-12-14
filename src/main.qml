@@ -22,6 +22,14 @@ Maui.ApplicationWindow
     readonly property alias currentTab : _layout.currentItem
 
     readonly property Term.Terminal currentTerminal : currentTab && currentTab.currentItem ? currentTab.currentItem.terminal : null
+    readonly property url terminalShader:
+    {
+        const shaders = Station.Station.shaders
+        for (let i = 0; i < shaders.length; ++i)
+            if (shaders[i].fileName === settings.shaderFile)
+                return shaders[i].url
+        return ""
+    }
     readonly property font defaultFont : Maui.Style.monospacedFont
     readonly property alias currentTabIndex : _layout.currentIndex
     readonly property bool compactToolbarLayout: !root.isWide
@@ -65,6 +73,7 @@ Maui.ApplicationWindow
     {
         id: settings
         property string colorScheme: "Maui-Dark"
+        property string shaderFile: ""
 
         property int lineSpacing : 0
         property int historySize : 1000
