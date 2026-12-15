@@ -2,6 +2,7 @@ import QtQuick
 import QtQuick.Controls
 
 import org.mauikit.controls as Maui
+import org.maui.station as Station
 
 Item
 {
@@ -203,7 +204,7 @@ Item
         // SplitView defers layout until polish. Size the host before the
         // terminal starts its shell in Component.onCompleted.
         branch.ensurePolished()
-        return addPane(branch.second, directory)
+        return addPane(branch.second, Station.Station.splitWorkingDirectory(directory))
     }
 
     function split(direction = preferredDirection)

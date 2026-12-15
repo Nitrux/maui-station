@@ -49,6 +49,11 @@ QString Station::resolveUrl(const QString &url, const QString &dir)
     return resolved;
 }
 
+QString Station::splitWorkingDirectory(const QString &directory)
+{
+    return QFileInfo(directory).isDir() ? directory : QDir::homePath();
+}
+
 void Station::refreshShaders()
 {
     QVariantList shaders;

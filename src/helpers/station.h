@@ -17,6 +17,7 @@ public Q_SLOTS:
     void refreshShaders();
     static bool isValidUrl(const QString &url);
     static QString resolveUrl(const QString &url, const QString &dir);
+    static QString splitWorkingDirectory(const QString &directory);
 
 Q_SIGNALS:
     void shadersChanged();
