@@ -1078,9 +1078,7 @@ Maui.ApplicationWindow
 
     function openTab(path : string) : Item
     {
-        const tab = _layout.addTab(_terminalComponent, {'path': path});
-        _layout.currentIndex = _layout.count -1
-        return tab
+        return _layout.addTab(_terminalComponent, {'path': path})
     }
 
     function shellQuote(value)

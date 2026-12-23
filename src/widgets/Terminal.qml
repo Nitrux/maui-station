@@ -163,6 +163,7 @@ Pane
                            control.session.sendText((urls[i]).toString().replace("file://", "")+ " ")
                        }
 
+        kterminal.visible: control.paneLayout.isCurrentTab
         kterminal.font: settings.font
         kterminal.colorScheme: settings.colorScheme
         kterminal.lineSpacing: settings.lineSpacing
