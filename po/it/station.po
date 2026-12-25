@@ -845,11 +845,13 @@ msgstr "© %1 Realizzato da Nitrux | Costruito con MauiKit"
 #~ msgid "%1%"
 #~ msgstr "%1%"
 
-#~ msgid "Family"
-#~ msgstr "Famiglia"
+#: ../mauikit-src/src/controls.6/FontPicker.qml:102
+msgid "Family"
+msgstr "Famiglia"
 
-#~ msgid "Size"
-#~ msgstr "Dimensione"
+#: ../mauikit-src/src/controls.6/FontPicker.qml:146
+msgid "Size"
+msgstr "Dimensione"
 
 #: src/widgets/SettingsDialog.qml
 msgid "Terminal Shader"
@@ -862,3 +864,39 @@ msgstr "Aggiungi effetti visivi, come scie animate del cursore."
 #: src/helpers/station.cpp
 msgid "None"
 msgstr "Nessuno"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:103
+msgid "Pick the font family."
+msgstr "Scegli la famiglia di caratteri."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:126
+msgid "Style"
+msgstr "Stile"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:127
+msgid "Font style."
+msgstr "Stile del carattere."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:147
+msgid "Font size from recommended values."
+msgstr "Scegli una delle dimensioni consigliate per il carattere."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:166
+msgid "Monospaced Fonts"
+msgstr "Caratteri a spaziatura fissa"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:167
+msgid "Display only monospaced fonts."
+msgstr "Mostra solo i caratteri a spaziatura fissa."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:178
+msgid "Preview"
+msgstr "Anteprima"
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:179
+msgid "Test the font."
+msgstr "Prova il carattere."
+
+#: ../mauikit-src/src/controls.6/FontPicker.qml:186
+msgid "The Quick Brown Fox Jumps Over The Lazy Dog"
+msgstr "Quel fez sghembo copre davanti."
